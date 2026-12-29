@@ -5,3 +5,6 @@
 .header-actions{display:flex;align-items:center;gap:8px;min-width:0}.shortcuts{margin-top:20px;display:grid;gap:3px}.shortcuts button{text-align:left;padding:7px 12px;color:#c5cabb;border-radius:7px}.shortcuts button:hover{background:#242b1e}@media(max-width:620px){.shortcuts{display:none}.header-actions{max-width:65%;gap:4px}.header-actions .search{max-width:100%;min-width:0}.header-actions #tools{padding:5px 7px;white-space:nowrap;font-size:12px}}
 
 .now .art{overflow:hidden}.now .art img{width:100%;height:100%;object-fit:cover}dialog a.outline{color:inherit;display:inline-block;text-decoration:none}
+
+[hidden]{display:none!important} #catalog-home{min-width:0;margin-bottom:16px}
+@media(max-width:620px){nav button{flex:1;min-width:0;text-align:center;justify-content:center;padding:7px 3px;font-size:12px}nav button i{display:none}}

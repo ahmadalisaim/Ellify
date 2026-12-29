@@ -10,137 +10,138 @@ Package | Version | Declared license(s) | Notice ID(s)
 [alloc-stdlib](https://crates.io/crates/alloc-stdlib/0.3.0) | 0.3.0 | BSD-3-Clause | See linked package
 [anyhow](https://crates.io/crates/anyhow/1.0.105) | 1.0.105 | MIT OR Apache-2.0 | 7, 3
 [arrayvec](https://crates.io/crates/arrayvec/0.7.9) | 0.7.9 | MIT OR Apache-2.0 | 8, 9
-[base64](https://crates.io/crates/base64/0.23.1) | 0.23.1 | MIT OR Apache-2.0 | 8, 10
-[bit-set](https://crates.io/crates/bit-set/0.11.1) | 0.11.1 | Apache-2.0 OR MIT | 11, 12
-[bit-vec](https://crates.io/crates/bit-vec/0.10.2) | 0.10.2 | Apache-2.0 OR MIT | 11, 12
-[bitflags](https://crates.io/crates/bitflags/1.3.2) | 1.3.2 | MIT/Apache-2.0 | 8, 13
-[bitflags](https://crates.io/crates/bitflags/2.13.3) | 2.13.3 | MIT OR Apache-2.0 | 8, 13
-[block-buffer](https://crates.io/crates/block-buffer/0.12.3) | 0.12.3 | MIT OR Apache-2.0 | 14, 15
-[brotli](https://crates.io/crates/brotli/9.1.6) | 9.1.6 | BSD-3-Clause AND MIT | 6, 16
+[base64](https://crates.io/crates/base64/0.22.1) | 0.22.1 | MIT OR Apache-2.0 | 8, 10
+[base64](https://crates.io/crates/base64/0.23.1) | 0.23.1 | MIT OR Apache-2.0 | 8, 11
+[bit-set](https://crates.io/crates/bit-set/0.11.1) | 0.11.1 | Apache-2.0 OR MIT | 12, 13
+[bit-vec](https://crates.io/crates/bit-vec/0.10.2) | 0.10.2 | Apache-2.0 OR MIT | 12, 13
+[bitflags](https://crates.io/crates/bitflags/1.3.2) | 1.3.2 | MIT/Apache-2.0 | 8, 14
+[bitflags](https://crates.io/crates/bitflags/2.13.3) | 2.13.3 | MIT OR Apache-2.0 | 8, 14
+[block-buffer](https://crates.io/crates/block-buffer/0.12.3) | 0.12.3 | MIT OR Apache-2.0 | 15, 16
+[brotli](https://crates.io/crates/brotli/9.1.6) | 9.1.6 | BSD-3-Clause AND MIT | 6, 17
 [brotli-decompressor](https://crates.io/crates/brotli-decompressor/6.4.2) | 6.4.2 | BSD-3-Clause/MIT | 6
-[bytemuck](https://crates.io/crates/bytemuck/1.25.2) | 1.25.2 | Zlib OR Apache-2.0 OR MIT | 17, 18, 19
+[bytemuck](https://crates.io/crates/bytemuck/1.25.2) | 1.25.2 | Zlib OR Apache-2.0 OR MIT | 18, 19, 20
 [byteorder](https://crates.io/crates/byteorder/1.5.1) | 1.5.1 | Unlicense OR MIT | 4, 5
-[bytes](https://crates.io/crates/bytes/1.12.2) | 1.12.2 | MIT | 20
+[bytes](https://crates.io/crates/bytes/1.12.2) | 1.12.2 | MIT | 21
 [camino](https://crates.io/crates/camino/1.2.6) | 1.2.6 | MIT OR Apache-2.0 | 8, 3
 [cargo-platform](https://crates.io/crates/cargo-platform/0.3.5) | 0.3.5 | MIT OR Apache-2.0 | 2, 3
 [cargo_metadata](https://crates.io/crates/cargo_metadata/0.23.1) | 0.23.1 | MIT | 3
-[cfb](https://crates.io/crates/cfb/0.14.0) | 0.14.0 | MIT | 21
-[cfg-if](https://crates.io/crates/cfg-if/1.0.5) | 1.0.5 | MIT OR Apache-2.0 | 8, 22
-[const-oid](https://crates.io/crates/const-oid/0.10.3) | 0.10.3 | Apache-2.0 OR MIT | 14, 23
-[cookie](https://crates.io/crates/cookie/0.18.4) | 0.18.4 | MIT OR Apache-2.0 | 24, 25
-[core_detect](https://crates.io/crates/core_detect/1.0.0) | 1.0.0 | MIT/Apache-2.0 | 8, 26
-[cpal](https://crates.io/crates/cpal/0.16.0) | 0.16.0 | Apache-2.0 | 27
-[cpufeatures](https://crates.io/crates/cpufeatures/0.3.2) | 0.3.2 | MIT OR Apache-2.0 | 14, 23
-[crc32fast](https://crates.io/crates/crc32fast/1.5.6) | 1.5.6 | MIT OR Apache-2.0 | 28, 29
-[crossbeam-channel](https://crates.io/crates/crossbeam-channel/0.5.17) | 0.5.17 | MIT OR Apache-2.0 | 8, 30, 31
-[crossbeam-utils](https://crates.io/crates/crossbeam-utils/0.8.23) | 0.8.23 | MIT OR Apache-2.0 | 8, 30
-[crypto-common](https://crates.io/crates/crypto-common/0.2.2) | 0.2.2 | MIT OR Apache-2.0 | 14, 32
-[cssparser](https://crates.io/crates/cssparser/0.38.0) | 0.38.0 | MPL-2.0 | 33
-[cssparser-macros](https://crates.io/crates/cssparser-macros/0.7.1) | 0.7.1 | MPL-2.0 | 33
-[ctor](https://crates.io/crates/ctor/1.0.15) | 1.0.15 | Apache-2.0 OR MIT | 28, 34
-[darling](https://crates.io/crates/darling/0.24.1) | 0.24.1 | MIT | 35
-[darling_core](https://crates.io/crates/darling_core/0.24.1) | 0.24.1 | MIT | 35
-[darling_macro](https://crates.io/crates/darling_macro/0.24.1) | 0.24.1 | MIT | 35
+[cfb](https://crates.io/crates/cfb/0.14.0) | 0.14.0 | MIT | 22
+[cfg-if](https://crates.io/crates/cfg-if/1.0.5) | 1.0.5 | MIT OR Apache-2.0 | 8, 23
+[const-oid](https://crates.io/crates/const-oid/0.10.3) | 0.10.3 | Apache-2.0 OR MIT | 15, 24
+[cookie](https://crates.io/crates/cookie/0.18.4) | 0.18.4 | MIT OR Apache-2.0 | 25, 26
+[core_detect](https://crates.io/crates/core_detect/1.0.0) | 1.0.0 | MIT/Apache-2.0 | 8, 27
+[cpal](https://crates.io/crates/cpal/0.16.0) | 0.16.0 | Apache-2.0 | 28
+[cpufeatures](https://crates.io/crates/cpufeatures/0.3.2) | 0.3.2 | MIT OR Apache-2.0 | 15, 24
+[crc32fast](https://crates.io/crates/crc32fast/1.5.6) | 1.5.6 | MIT OR Apache-2.0 | 29, 30
+[crossbeam-channel](https://crates.io/crates/crossbeam-channel/0.5.17) | 0.5.17 | MIT OR Apache-2.0 | 8, 31, 32
+[crossbeam-utils](https://crates.io/crates/crossbeam-utils/0.8.23) | 0.8.23 | MIT OR Apache-2.0 | 8, 31
+[crypto-common](https://crates.io/crates/crypto-common/0.2.2) | 0.2.2 | MIT OR Apache-2.0 | 15, 33
+[cssparser](https://crates.io/crates/cssparser/0.38.0) | 0.38.0 | MPL-2.0 | 34
+[cssparser-macros](https://crates.io/crates/cssparser-macros/0.7.1) | 0.7.1 | MPL-2.0 | 34
+[ctor](https://crates.io/crates/ctor/1.0.15) | 1.0.15 | Apache-2.0 OR MIT | 29, 35
+[darling](https://crates.io/crates/darling/0.24.1) | 0.24.1 | MIT | 36
+[darling_core](https://crates.io/crates/darling_core/0.24.1) | 0.24.1 | MIT | 36
+[darling_macro](https://crates.io/crates/darling_macro/0.24.1) | 0.24.1 | MIT | 36
 [dasp_sample](https://crates.io/crates/dasp_sample/0.11.0) | 0.11.0 | MIT OR Apache-2.0 | See linked package
-[data-encoding](https://crates.io/crates/data-encoding/2.12.0) | 2.12.0 | MIT | 36
-[deranged](https://crates.io/crates/deranged/0.5.9) | 0.5.9 | MIT OR Apache-2.0 | 37, 38
-[derive_more](https://crates.io/crates/derive_more/2.1.1) | 2.1.1 | MIT | 39
-[derive_more-impl](https://crates.io/crates/derive_more-impl/2.1.1) | 2.1.1 | MIT | 39
-[digest](https://crates.io/crates/digest/0.11.3) | 0.11.3 | MIT OR Apache-2.0 | 14, 40
-[dirs](https://crates.io/crates/dirs/7.0.0) | 7.0.0 | MIT OR Apache-2.0 | 41, 42
-[dirs-sys](https://crates.io/crates/dirs-sys/0.5.0) | 0.5.0 | MIT OR Apache-2.0 | 41, 42
+[data-encoding](https://crates.io/crates/data-encoding/2.12.0) | 2.12.0 | MIT | 37
+[deranged](https://crates.io/crates/deranged/0.5.9) | 0.5.9 | MIT OR Apache-2.0 | 38, 39
+[derive_more](https://crates.io/crates/derive_more/2.1.1) | 2.1.1 | MIT | 40
+[derive_more-impl](https://crates.io/crates/derive_more-impl/2.1.1) | 2.1.1 | MIT | 40
+[digest](https://crates.io/crates/digest/0.11.3) | 0.11.3 | MIT OR Apache-2.0 | 15, 41
+[dirs](https://crates.io/crates/dirs/7.0.0) | 7.0.0 | MIT OR Apache-2.0 | 42, 43
+[dirs-sys](https://crates.io/crates/dirs-sys/0.5.0) | 0.5.0 | MIT OR Apache-2.0 | 42, 43
 [displaydoc](https://crates.io/crates/displaydoc/0.2.7) | 0.2.7 | MIT OR Apache-2.0 | 8, 3
-[dom_query](https://crates.io/crates/dom_query/0.30.1) | 0.30.1 | MIT | 43
-[dpi](https://crates.io/crates/dpi/0.1.2) | 0.1.2 | Apache-2.0 AND MIT | 28, 44
+[dom_query](https://crates.io/crates/dom_query/0.30.1) | 0.30.1 | MIT | 44
+[dpi](https://crates.io/crates/dpi/0.1.2) | 0.1.2 | Apache-2.0 AND MIT | 29, 45
 [dtoa](https://crates.io/crates/dtoa/1.0.11) | 1.0.11 | MIT OR Apache-2.0 | 7, 3
-[dtoa-short](https://crates.io/crates/dtoa-short/0.3.5) | 0.3.5 | MPL-2.0 | 45
-[dunce](https://crates.io/crates/dunce/1.0.5) | 1.0.5 | CC0-1.0 OR MIT-0 OR Apache-2.0 | 46
+[dtoa-short](https://crates.io/crates/dtoa-short/0.3.5) | 0.3.5 | MPL-2.0 | 46
+[dunce](https://crates.io/crates/dunce/1.0.5) | 1.0.5 | CC0-1.0 OR MIT-0 OR Apache-2.0 | 47
 [dyn-clone](https://crates.io/crates/dyn-clone/1.0.20) | 1.0.20 | MIT OR Apache-2.0 | 7, 3
-[encoding_rs](https://crates.io/crates/encoding_rs/0.8.44) | 0.8.44 | (Apache-2.0 OR MIT) AND BSD-3-Clause | 47, 27, 48, 49
-[equivalent](https://crates.io/crates/equivalent/1.0.3) | 1.0.3 | Apache-2.0 OR MIT | 8, 50
+[encoding_rs](https://crates.io/crates/encoding_rs/0.8.44) | 0.8.44 | (Apache-2.0 OR MIT) AND BSD-3-Clause | 48, 28, 49, 50
+[equivalent](https://crates.io/crates/equivalent/1.0.3) | 1.0.3 | Apache-2.0 OR MIT | 8, 51
 [erased-serde](https://crates.io/crates/erased-serde/0.4.12) | 0.4.12 | MIT OR Apache-2.0 | 7, 3
-[extended](https://crates.io/crates/extended/0.1.0) | 0.1.0 | MIT | 51
+[extended](https://crates.io/crates/extended/0.1.0) | 0.1.0 | MIT | 52
 [fastrand](https://crates.io/crates/fastrand/2.5.0) | 2.5.0 | Apache-2.0 OR MIT | 8, 3
-[fdeflate](https://crates.io/crates/fdeflate/0.3.7) | 0.3.7 | MIT OR Apache-2.0 | 52, 53
-[flate2](https://crates.io/crates/flate2/1.2.0) | 1.2.0 | MIT OR Apache-2.0 | 8, 54
-[fnv](https://crates.io/crates/fnv/1.0.7) | 1.0.7 | Apache-2.0 / MIT | 8, 55
-[foldhash](https://crates.io/crates/foldhash/0.2.0) | 0.2.0 | Zlib | 56
-[form_urlencoded](https://crates.io/crates/form_urlencoded/1.2.3) | 1.2.3 | MIT OR Apache-2.0 | 8, 57
-[getrandom](https://crates.io/crates/getrandom/0.3.4) | 0.3.4 | MIT OR Apache-2.0 | 58, 59
-[getrandom](https://crates.io/crates/getrandom/0.4.4) | 0.4.4 | MIT OR Apache-2.0 | 58, 60
-[glob](https://crates.io/crates/glob/0.3.4) | 0.3.4 | MIT OR Apache-2.0 | 8, 13
-[hashbrown](https://crates.io/crates/hashbrown/0.17.2) | 0.17.2 | MIT OR Apache-2.0 | 8, 61
-[heck](https://crates.io/crates/heck/0.5.0) | 0.5.0 | MIT OR Apache-2.0 | 8, 62
-[html5ever](https://crates.io/crates/html5ever/0.40.1) | 0.40.1 | MIT OR Apache-2.0 | 8, 63
-[http](https://crates.io/crates/http/1.6.0) | 1.6.0 | MIT OR Apache-2.0 | 64, 65
-[hybrid-array](https://crates.io/crates/hybrid-array/0.4.16) | 0.4.16 | MIT OR Apache-2.0 | 14, 66
-[ico](https://crates.io/crates/ico/0.6.0) | 0.6.0 | MIT | 67
-[icu_collections](https://crates.io/crates/icu_collections/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[icu_locale_core](https://crates.io/crates/icu_locale_core/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[icu_normalizer](https://crates.io/crates/icu_normalizer/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[icu_normalizer_data](https://crates.io/crates/icu_normalizer_data/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[icu_properties](https://crates.io/crates/icu_properties/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[icu_properties_data](https://crates.io/crates/icu_properties_data/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[icu_provider](https://crates.io/crates/icu_provider/2.4.0) | 2.4.0 | Unicode-3.0 | 68
-[ident_case](https://crates.io/crates/ident_case/1.0.1) | 1.0.1 | MIT/Apache-2.0 | 69
-[idna](https://crates.io/crates/idna/1.1.0) | 1.1.0 | MIT OR Apache-2.0 | 8, 70
-[idna_adapter](https://crates.io/crates/idna_adapter/1.2.2) | 1.2.2 | Apache-2.0 OR MIT | 8, 71
-[indexmap](https://crates.io/crates/indexmap/2.15.0) | 2.15.0 | Apache-2.0 OR MIT | 8, 72
-[infer](https://crates.io/crates/infer/0.22.0) | 0.22.0 | MIT | 73
+[fdeflate](https://crates.io/crates/fdeflate/0.3.7) | 0.3.7 | MIT OR Apache-2.0 | 53, 54
+[flate2](https://crates.io/crates/flate2/1.2.0) | 1.2.0 | MIT OR Apache-2.0 | 8, 55
+[fnv](https://crates.io/crates/fnv/1.0.7) | 1.0.7 | Apache-2.0 / MIT | 8, 56
+[foldhash](https://crates.io/crates/foldhash/0.2.0) | 0.2.0 | Zlib | 57
+[form_urlencoded](https://crates.io/crates/form_urlencoded/1.2.3) | 1.2.3 | MIT OR Apache-2.0 | 8, 58
+[getrandom](https://crates.io/crates/getrandom/0.3.4) | 0.3.4 | MIT OR Apache-2.0 | 59, 60
+[getrandom](https://crates.io/crates/getrandom/0.4.4) | 0.4.4 | MIT OR Apache-2.0 | 59, 61
+[glob](https://crates.io/crates/glob/0.3.4) | 0.3.4 | MIT OR Apache-2.0 | 8, 14
+[hashbrown](https://crates.io/crates/hashbrown/0.17.2) | 0.17.2 | MIT OR Apache-2.0 | 8, 62
+[heck](https://crates.io/crates/heck/0.5.0) | 0.5.0 | MIT OR Apache-2.0 | 8, 63
+[html5ever](https://crates.io/crates/html5ever/0.40.1) | 0.40.1 | MIT OR Apache-2.0 | 8, 64
+[http](https://crates.io/crates/http/1.6.0) | 1.6.0 | MIT OR Apache-2.0 | 65, 66
+[hybrid-array](https://crates.io/crates/hybrid-array/0.4.16) | 0.4.16 | MIT OR Apache-2.0 | 15, 67
+[ico](https://crates.io/crates/ico/0.6.0) | 0.6.0 | MIT | 68
+[icu_collections](https://crates.io/crates/icu_collections/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[icu_locale_core](https://crates.io/crates/icu_locale_core/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[icu_normalizer](https://crates.io/crates/icu_normalizer/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[icu_normalizer_data](https://crates.io/crates/icu_normalizer_data/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[icu_properties](https://crates.io/crates/icu_properties/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[icu_properties_data](https://crates.io/crates/icu_properties_data/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[icu_provider](https://crates.io/crates/icu_provider/2.4.0) | 2.4.0 | Unicode-3.0 | 69
+[ident_case](https://crates.io/crates/ident_case/1.0.1) | 1.0.1 | MIT/Apache-2.0 | 70
+[idna](https://crates.io/crates/idna/1.1.0) | 1.1.0 | MIT OR Apache-2.0 | 8, 71
+[idna_adapter](https://crates.io/crates/idna_adapter/1.2.2) | 1.2.2 | Apache-2.0 OR MIT | 8, 72
+[indexmap](https://crates.io/crates/indexmap/2.15.0) | 2.15.0 | Apache-2.0 OR MIT | 8, 73
+[infer](https://crates.io/crates/infer/0.22.0) | 0.22.0 | MIT | 74
 [itoa](https://crates.io/crates/itoa/1.0.19) | 1.0.19 | MIT OR Apache-2.0 | 7, 3
-[json-patch](https://crates.io/crates/json-patch/5.0.0) | 5.0.0 | MIT/Apache-2.0 | 28, 74
-[jsonptr](https://crates.io/crates/jsonptr/0.8.2) | 0.8.2 | MIT OR Apache-2.0 | 75, 76
-[keyboard-types](https://crates.io/crates/keyboard-types/0.8.3) | 0.8.3 | MIT OR Apache-2.0 | 8, 77
+[json-patch](https://crates.io/crates/json-patch/5.0.0) | 5.0.0 | MIT/Apache-2.0 | 29, 75
+[jsonptr](https://crates.io/crates/jsonptr/0.8.2) | 0.8.2 | MIT OR Apache-2.0 | 76, 77
+[keyboard-types](https://crates.io/crates/keyboard-types/0.8.3) | 0.8.3 | MIT OR Apache-2.0 | 8, 78
 [lazy_static](https://crates.io/crates/lazy_static/1.5.1) | 1.5.1 | MIT OR Apache-2.0 | 8, 3
-[libc](https://crates.io/crates/libc/0.2.192) | 0.2.192 | MIT OR Apache-2.0 | 7, 78
-[litemap](https://crates.io/crates/litemap/0.8.3) | 0.8.3 | Unicode-3.0 | 68
-[lock_api](https://crates.io/crates/lock_api/0.4.14) | 0.4.14 | MIT OR Apache-2.0 | 8, 79
+[libc](https://crates.io/crates/libc/0.2.192) | 0.2.192 | MIT OR Apache-2.0 | 7, 79
+[litemap](https://crates.io/crates/litemap/0.8.3) | 0.8.3 | Unicode-3.0 | 69
+[lock_api](https://crates.io/crates/lock_api/0.4.14) | 0.4.14 | MIT OR Apache-2.0 | 8, 80
 [lofty](https://crates.io/crates/lofty/0.22.4) | 0.22.4 | MIT OR Apache-2.0 | See linked package
 [lofty_attr](https://crates.io/crates/lofty_attr/0.11.1) | 0.11.1 | MIT OR Apache-2.0 | See linked package
-[log](https://crates.io/crates/log/0.4.35) | 0.4.35 | MIT OR Apache-2.0 | 8, 13
-[markup5ever](https://crates.io/crates/markup5ever/0.40.0) | 0.40.0 | MIT OR Apache-2.0 | 8, 63
+[log](https://crates.io/crates/log/0.4.35) | 0.4.35 | MIT OR Apache-2.0 | 8, 14
+[markup5ever](https://crates.io/crates/markup5ever/0.40.0) | 0.40.0 | MIT OR Apache-2.0 | 8, 64
 [memchr](https://crates.io/crates/memchr/2.8.4) | 2.8.4 | Unlicense OR MIT | 4, 5
-[mime](https://crates.io/crates/mime/0.3.18) | 0.3.18 | MIT OR Apache-2.0 | 8, 80
-[miniz_oxide](https://crates.io/crates/miniz_oxide/0.8.9) | 0.8.9 | MIT OR Zlib OR Apache-2.0 | 81, 52, 82, 83
-[miniz_oxide](https://crates.io/crates/miniz_oxide/0.9.1) | 0.9.1 | MIT OR Zlib OR Apache-2.0 | 81, 52, 82, 83
-[muda](https://crates.io/crates/muda/0.22.3) | 0.22.3 | Apache-2.0 OR MIT | 8, 84, 85
-[multiversion_no_op](https://crates.io/crates/multiversion_no_op/1.0.0) | 1.0.0 | Apache-2.0 OR MIT | 86, 27, 48
-[new_debug_unreachable](https://crates.io/crates/new_debug_unreachable/1.0.6) | 1.0.6 | MIT | 87
-[num-bigint](https://crates.io/crates/num-bigint/0.4.8) | 0.4.8 | MIT OR Apache-2.0 | 8, 13
-[num-conv](https://crates.io/crates/num-conv/0.2.2) | 0.2.2 | MIT OR Apache-2.0 | 52, 88
-[num-integer](https://crates.io/crates/num-integer/0.1.47) | 0.1.47 | MIT OR Apache-2.0 | 8, 13
-[num-rational](https://crates.io/crates/num-rational/0.4.2) | 0.4.2 | MIT OR Apache-2.0 | 8, 13
-[num-traits](https://crates.io/crates/num-traits/0.2.19) | 0.2.19 | MIT OR Apache-2.0 | 8, 13
+[mime](https://crates.io/crates/mime/0.3.18) | 0.3.18 | MIT OR Apache-2.0 | 8, 81
+[miniz_oxide](https://crates.io/crates/miniz_oxide/0.8.9) | 0.8.9 | MIT OR Zlib OR Apache-2.0 | 82, 53, 83, 84
+[miniz_oxide](https://crates.io/crates/miniz_oxide/0.9.1) | 0.9.1 | MIT OR Zlib OR Apache-2.0 | 82, 53, 83, 84
+[muda](https://crates.io/crates/muda/0.22.3) | 0.22.3 | Apache-2.0 OR MIT | 8, 85, 86
+[multiversion_no_op](https://crates.io/crates/multiversion_no_op/1.0.0) | 1.0.0 | Apache-2.0 OR MIT | 87, 28, 49
+[new_debug_unreachable](https://crates.io/crates/new_debug_unreachable/1.0.6) | 1.0.6 | MIT | 88
+[num-bigint](https://crates.io/crates/num-bigint/0.4.8) | 0.4.8 | MIT OR Apache-2.0 | 8, 14
+[num-conv](https://crates.io/crates/num-conv/0.2.2) | 0.2.2 | MIT OR Apache-2.0 | 53, 89
+[num-integer](https://crates.io/crates/num-integer/0.1.47) | 0.1.47 | MIT OR Apache-2.0 | 8, 14
+[num-rational](https://crates.io/crates/num-rational/0.4.2) | 0.4.2 | MIT OR Apache-2.0 | 8, 14
+[num-traits](https://crates.io/crates/num-traits/0.2.19) | 0.2.19 | MIT OR Apache-2.0 | 8, 14
 [ogg_pager](https://crates.io/crates/ogg_pager/0.7.2) | 0.7.2 | MIT OR Apache-2.0 | See linked package
-[option-ext](https://crates.io/crates/option-ext/0.2.0) | 0.2.0 | MPL-2.0 | 89
-[parking_lot](https://crates.io/crates/parking_lot/0.12.5) | 0.12.5 | MIT OR Apache-2.0 | 8, 79
-[parking_lot_core](https://crates.io/crates/parking_lot_core/0.9.12) | 0.9.12 | MIT OR Apache-2.0 | 8, 79
+[option-ext](https://crates.io/crates/option-ext/0.2.0) | 0.2.0 | MPL-2.0 | 90
+[parking_lot](https://crates.io/crates/parking_lot/0.12.5) | 0.12.5 | MIT OR Apache-2.0 | 8, 80
+[parking_lot_core](https://crates.io/crates/parking_lot_core/0.9.12) | 0.9.12 | MIT OR Apache-2.0 | 8, 80
 [paste](https://crates.io/crates/paste/1.0.15) | 1.0.15 | MIT OR Apache-2.0 | 7, 3
-[percent-encoding](https://crates.io/crates/percent-encoding/2.3.2) | 2.3.2 | MIT OR Apache-2.0 | 8, 70
-[phf](https://crates.io/crates/phf/0.14.0) | 0.14.0 | MIT | 90
-[phf_generator](https://crates.io/crates/phf_generator/0.14.0) | 0.14.0 | MIT | 90
-[phf_macros](https://crates.io/crates/phf_macros/0.14.0) | 0.14.0 | MIT | 90
-[phf_shared](https://crates.io/crates/phf_shared/0.14.0) | 0.14.0 | MIT | 90
-[pin-project-lite](https://crates.io/crates/pin-project-lite/0.2.19) | 0.2.19 | Apache-2.0 OR MIT | 52, 3
-[plist](https://crates.io/crates/plist/1.11.1) | 1.11.1 | MIT | 91
-[png](https://crates.io/crates/png/0.18.1) | 0.18.1 | MIT OR Apache-2.0 | 8, 92
-[potential_utf](https://crates.io/crates/potential_utf/0.1.6) | 0.1.6 | Unicode-3.0 | 68
-[powerfmt](https://crates.io/crates/powerfmt/0.2.1) | 0.2.1 | MIT OR Apache-2.0 | 93, 94
-[precomputed-hash](https://crates.io/crates/precomputed-hash/0.1.1) | 0.1.1 | MIT | 95
+[percent-encoding](https://crates.io/crates/percent-encoding/2.3.2) | 2.3.2 | MIT OR Apache-2.0 | 8, 71
+[phf](https://crates.io/crates/phf/0.14.0) | 0.14.0 | MIT | 91
+[phf_generator](https://crates.io/crates/phf_generator/0.14.0) | 0.14.0 | MIT | 91
+[phf_macros](https://crates.io/crates/phf_macros/0.14.0) | 0.14.0 | MIT | 91
+[phf_shared](https://crates.io/crates/phf_shared/0.14.0) | 0.14.0 | MIT | 91
+[pin-project-lite](https://crates.io/crates/pin-project-lite/0.2.19) | 0.2.19 | Apache-2.0 OR MIT | 53, 3
+[plist](https://crates.io/crates/plist/1.11.1) | 1.11.1 | MIT | 92
+[png](https://crates.io/crates/png/0.18.1) | 0.18.1 | MIT OR Apache-2.0 | 8, 93
+[potential_utf](https://crates.io/crates/potential_utf/0.1.6) | 0.1.6 | Unicode-3.0 | 69
+[powerfmt](https://crates.io/crates/powerfmt/0.2.1) | 0.2.1 | MIT OR Apache-2.0 | 94, 95
+[precomputed-hash](https://crates.io/crates/precomputed-hash/0.1.1) | 0.1.1 | MIT | 96
 [proc-macro2](https://crates.io/crates/proc-macro2/1.0.113) | 1.0.113 | MIT OR Apache-2.0 | 7, 3
-[quick-xml](https://crates.io/crates/quick-xml/0.43.0) | 0.43.0 | MIT | 96
+[quick-xml](https://crates.io/crates/quick-xml/0.43.0) | 0.43.0 | MIT | 97
 [quote](https://crates.io/crates/quote/1.0.47) | 1.0.47 | MIT OR Apache-2.0 | 7, 3
-[raw-window-handle](https://crates.io/crates/raw-window-handle/0.6.2) | 0.6.2 | MIT OR Apache-2.0 OR Zlib | 52, 97, 98
-[regex](https://crates.io/crates/regex/1.13.2) | 1.13.2 | MIT OR Apache-2.0 | 8, 13
-[regex-automata](https://crates.io/crates/regex-automata/0.4.19) | 0.4.19 | MIT OR Apache-2.0 | 8, 13
-[regex-syntax](https://crates.io/crates/regex-syntax/0.8.12) | 0.8.12 | MIT OR Apache-2.0 | 8, 13
-[rfd](https://crates.io/crates/rfd/0.15.4) | 0.15.4 | MIT | 99
-[rodio](https://crates.io/crates/rodio/0.21.1) | 0.21.1 | MIT OR Apache-2.0 | 100, 3
+[raw-window-handle](https://crates.io/crates/raw-window-handle/0.6.2) | 0.6.2 | MIT OR Apache-2.0 OR Zlib | 53, 98, 99
+[regex](https://crates.io/crates/regex/1.13.2) | 1.13.2 | MIT OR Apache-2.0 | 8, 14
+[regex-automata](https://crates.io/crates/regex-automata/0.4.19) | 0.4.19 | MIT OR Apache-2.0 | 8, 14
+[regex-syntax](https://crates.io/crates/regex-syntax/0.8.12) | 0.8.12 | MIT OR Apache-2.0 | 8, 14
+[rfd](https://crates.io/crates/rfd/0.15.4) | 0.15.4 | MIT | 100
+[rodio](https://crates.io/crates/rodio/0.21.1) | 0.21.1 | MIT OR Apache-2.0 | 101, 3
 [rustc-hash](https://crates.io/crates/rustc-hash/2.1.5) | 2.1.5 | Apache-2.0 OR MIT | 7, 3
-[same-file](https://crates.io/crates/same-file/1.0.6) | 1.0.6 | Unlicense/MIT | 4, 101
-[schemars](https://crates.io/crates/schemars/0.8.22) | 0.8.22 | MIT | 102
-[schemars_derive](https://crates.io/crates/schemars_derive/0.8.22) | 0.8.22 | MIT | 102
-[scopeguard](https://crates.io/crates/scopeguard/1.2.0) | 1.2.0 | MIT OR Apache-2.0 | 8, 103
+[same-file](https://crates.io/crates/same-file/1.0.6) | 1.0.6 | Unlicense/MIT | 4, 102
+[schemars](https://crates.io/crates/schemars/0.8.22) | 0.8.22 | MIT | 103
+[schemars_derive](https://crates.io/crates/schemars_derive/0.8.22) | 0.8.22 | MIT | 103
+[scopeguard](https://crates.io/crates/scopeguard/1.2.0) | 1.2.0 | MIT OR Apache-2.0 | 8, 104
 [selectors](https://crates.io/crates/selectors/0.41.0) | 0.41.0 | MPL-2.0 | See linked package
 [semver](https://crates.io/crates/semver/1.0.28) | 1.0.28 | MIT OR Apache-2.0 | 7, 3
 [serde](https://crates.io/crates/serde/1.0.230) | 1.0.230 | MIT OR Apache-2.0 | 7, 3
@@ -150,20 +151,20 @@ Package | Version | Declared license(s) | Notice ID(s)
 [serde_derive_internals](https://crates.io/crates/serde_derive_internals/0.29.1) | 0.29.1 | MIT OR Apache-2.0 | 7, 3
 [serde_json](https://crates.io/crates/serde_json/1.0.157) | 1.0.157 | MIT OR Apache-2.0 | 7, 3
 [serde_repr](https://crates.io/crates/serde_repr/0.1.21) | 0.1.21 | MIT OR Apache-2.0 | 7, 3
-[serde_spanned](https://crates.io/crates/serde_spanned/1.1.3) | 1.1.3 | MIT OR Apache-2.0 | 104, 105
-[serde_with](https://crates.io/crates/serde_with/3.25.0) | 3.25.0 | MIT OR Apache-2.0 | 8, 106
-[serde_with_macros](https://crates.io/crates/serde_with_macros/3.25.0) | 3.25.0 | MIT OR Apache-2.0 | 8, 106
-[serialize-to-javascript](https://crates.io/crates/serialize-to-javascript/0.1.2) | 0.1.2 | MIT OR Apache-2.0 | 27, 107
-[serialize-to-javascript-impl](https://crates.io/crates/serialize-to-javascript-impl/0.1.2) | 0.1.2 | MIT OR Apache-2.0 | 27, 107
+[serde_spanned](https://crates.io/crates/serde_spanned/1.1.3) | 1.1.3 | MIT OR Apache-2.0 | 105, 106
+[serde_with](https://crates.io/crates/serde_with/3.25.0) | 3.25.0 | MIT OR Apache-2.0 | 8, 107
+[serde_with_macros](https://crates.io/crates/serde_with_macros/3.25.0) | 3.25.0 | MIT OR Apache-2.0 | 8, 107
+[serialize-to-javascript](https://crates.io/crates/serialize-to-javascript/0.1.2) | 0.1.2 | MIT OR Apache-2.0 | 28, 108
+[serialize-to-javascript-impl](https://crates.io/crates/serialize-to-javascript-impl/0.1.2) | 0.1.2 | MIT OR Apache-2.0 | 28, 108
 [servo_arc](https://crates.io/crates/servo_arc/0.5.0) | 0.5.0 | MIT OR Apache-2.0 | 8, 3
-[sha2](https://crates.io/crates/sha2/0.11.3) | 0.11.3 | MIT OR Apache-2.0 | 14, 108
-[simd-adler32](https://crates.io/crates/simd-adler32/0.3.10) | 0.3.10 | MIT | 109
-[simdutf8](https://crates.io/crates/simdutf8/0.1.5) | 0.1.5 | MIT OR Apache-2.0 | 52, 69
-[siphasher](https://crates.io/crates/siphasher/1.0.6) | 1.0.6 | MIT OR Apache-2.0 | 110, 27, 111
-[smallvec](https://crates.io/crates/smallvec/1.16.7) | 1.16.7 | MIT OR Apache-2.0 | 8, 112
-[stable_deref_trait](https://crates.io/crates/stable_deref_trait/1.2.1) | 1.2.1 | MIT OR Apache-2.0 | 8, 113
-[string_cache](https://crates.io/crates/string_cache/0.11.0) | 0.11.0 | MIT OR Apache-2.0 | 8, 114
-[strsim](https://crates.io/crates/strsim/0.11.1) | 0.11.1 | MIT | 115
+[sha2](https://crates.io/crates/sha2/0.11.3) | 0.11.3 | MIT OR Apache-2.0 | 15, 109
+[simd-adler32](https://crates.io/crates/simd-adler32/0.3.10) | 0.3.10 | MIT | 110
+[simdutf8](https://crates.io/crates/simdutf8/0.1.5) | 0.1.5 | MIT OR Apache-2.0 | 53, 70
+[siphasher](https://crates.io/crates/siphasher/1.0.6) | 1.0.6 | MIT OR Apache-2.0 | 111, 28, 112
+[smallvec](https://crates.io/crates/smallvec/1.16.7) | 1.16.7 | MIT OR Apache-2.0 | 8, 113
+[stable_deref_trait](https://crates.io/crates/stable_deref_trait/1.2.1) | 1.2.1 | MIT OR Apache-2.0 | 8, 114
+[string_cache](https://crates.io/crates/string_cache/0.11.0) | 0.11.0 | MIT OR Apache-2.0 | 8, 115
+[strsim](https://crates.io/crates/strsim/0.11.1) | 0.11.1 | MIT | 116
 [symphonia](https://crates.io/crates/symphonia/0.5.5) | 0.5.5 | MPL-2.0 | See linked package
 [symphonia-bundle-flac](https://crates.io/crates/symphonia-bundle-flac/0.5.5) | 0.5.5 | MPL-2.0 | See linked package
 [symphonia-bundle-mp3](https://crates.io/crates/symphonia-bundle-mp3/0.5.5) | 0.5.5 | MPL-2.0 | See linked package
@@ -182,74 +183,74 @@ Package | Version | Declared license(s) | Notice ID(s)
 [symphonia-utils-xiph](https://crates.io/crates/symphonia-utils-xiph/0.5.5) | 0.5.5 | MPL-2.0 | See linked package
 [syn](https://crates.io/crates/syn/2.0.119) | 2.0.119 | MIT OR Apache-2.0 | 7, 3
 [syn](https://crates.io/crates/syn/3.0.12) | 3.0.12 | MIT OR Apache-2.0 | 7, 3
-[synstructure](https://crates.io/crates/synstructure/0.14.0) | 0.14.0 | MIT | 116
-[tao](https://crates.io/crates/tao/0.38.0) | 0.38.0 | Apache-2.0 | 28, 117
-[tauri](https://crates.io/crates/tauri/2.13.1) | 2.13.1 | Apache-2.0 OR MIT | 52, 118
-[tauri-codegen](https://crates.io/crates/tauri-codegen/2.8.1) | 2.8.1 | Apache-2.0 OR MIT | 52, 118
-[tauri-macros](https://crates.io/crates/tauri-macros/2.8.1) | 2.8.1 | Apache-2.0 OR MIT | 52, 118
-[tauri-runtime](https://crates.io/crates/tauri-runtime/2.13.1) | 2.13.1 | Apache-2.0 OR MIT | 52, 118
-[tauri-runtime-wry](https://crates.io/crates/tauri-runtime-wry/2.14.0) | 2.14.0 | Apache-2.0 OR MIT | 52, 118
-[tauri-utils](https://crates.io/crates/tauri-utils/2.11.1) | 2.11.1 | Apache-2.0 OR MIT | 52, 118
-[tendril](https://crates.io/crates/tendril/0.5.1) | 0.5.1 | MIT OR Apache-2.0 | 8, 119
+[synstructure](https://crates.io/crates/synstructure/0.14.0) | 0.14.0 | MIT | 117
+[tao](https://crates.io/crates/tao/0.38.0) | 0.38.0 | Apache-2.0 | 29, 118
+[tauri](https://crates.io/crates/tauri/2.13.1) | 2.13.1 | Apache-2.0 OR MIT | 53, 119
+[tauri-codegen](https://crates.io/crates/tauri-codegen/2.8.1) | 2.8.1 | Apache-2.0 OR MIT | 53, 119
+[tauri-macros](https://crates.io/crates/tauri-macros/2.8.1) | 2.8.1 | Apache-2.0 OR MIT | 53, 119
+[tauri-runtime](https://crates.io/crates/tauri-runtime/2.13.1) | 2.13.1 | Apache-2.0 OR MIT | 53, 119
+[tauri-runtime-wry](https://crates.io/crates/tauri-runtime-wry/2.14.0) | 2.14.0 | Apache-2.0 OR MIT | 53, 119
+[tauri-utils](https://crates.io/crates/tauri-utils/2.11.1) | 2.11.1 | Apache-2.0 OR MIT | 53, 119
+[tendril](https://crates.io/crates/tendril/0.5.1) | 0.5.1 | MIT OR Apache-2.0 | 8, 120
 [thiserror](https://crates.io/crates/thiserror/2.0.27) | 2.0.27 | MIT OR Apache-2.0 | 7, 3
 [thiserror-impl](https://crates.io/crates/thiserror-impl/2.0.27) | 2.0.27 | MIT OR Apache-2.0 | 7, 3
-[time](https://crates.io/crates/time/0.3.55) | 0.3.55 | MIT OR Apache-2.0 | 52, 120
-[time-core](https://crates.io/crates/time-core/0.1.9) | 0.1.9 | MIT OR Apache-2.0 | 52, 120
-[time-macros](https://crates.io/crates/time-macros/0.2.32) | 0.2.32 | MIT OR Apache-2.0 | 52, 120
-[tinystr](https://crates.io/crates/tinystr/0.8.5) | 0.8.5 | Unicode-3.0 | 68
-[tokio](https://crates.io/crates/tokio/1.55.1) | 1.55.1 | MIT | 121
-[toml](https://crates.io/crates/toml/1.2.3+spec-1.1.0) | 1.2.3+spec-1.1.0 | MIT OR Apache-2.0 | 104, 105
-[toml_datetime](https://crates.io/crates/toml_datetime/1.1.3+spec-1.1.0) | 1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | 104, 105
-[toml_parser](https://crates.io/crates/toml_parser/1.1.7+spec-1.1.0) | 1.1.7+spec-1.1.0 | MIT OR Apache-2.0 | 104, 105
-[toml_writer](https://crates.io/crates/toml_writer/1.2.0+spec-1.1.0) | 1.2.0+spec-1.1.0 | MIT OR Apache-2.0 | 104, 105
+[time](https://crates.io/crates/time/0.3.55) | 0.3.55 | MIT OR Apache-2.0 | 53, 121
+[time-core](https://crates.io/crates/time-core/0.1.9) | 0.1.9 | MIT OR Apache-2.0 | 53, 121
+[time-macros](https://crates.io/crates/time-macros/0.2.32) | 0.2.32 | MIT OR Apache-2.0 | 53, 121
+[tinystr](https://crates.io/crates/tinystr/0.8.5) | 0.8.5 | Unicode-3.0 | 69
+[tokio](https://crates.io/crates/tokio/1.55.1) | 1.55.1 | MIT | 122
+[toml](https://crates.io/crates/toml/1.2.3+spec-1.1.0) | 1.2.3+spec-1.1.0 | MIT OR Apache-2.0 | 105, 106
+[toml_datetime](https://crates.io/crates/toml_datetime/1.1.3+spec-1.1.0) | 1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | 105, 106
+[toml_parser](https://crates.io/crates/toml_parser/1.1.7+spec-1.1.0) | 1.1.7+spec-1.1.0 | MIT OR Apache-2.0 | 105, 106
+[toml_writer](https://crates.io/crates/toml_writer/1.2.0+spec-1.1.0) | 1.2.0+spec-1.1.0 | MIT OR Apache-2.0 | 105, 106
 [typeid](https://crates.io/crates/typeid/1.0.3) | 1.0.3 | MIT OR Apache-2.0 | 7, 3
-[typenum](https://crates.io/crates/typenum/1.20.1) | 1.20.1 | MIT OR Apache-2.0 | 122, 123, 124
-[unicode-ident](https://crates.io/crates/unicode-ident/1.0.27) | 1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 | 7, 3, 125
-[unicode-segmentation](https://crates.io/crates/unicode-segmentation/1.14.0) | 1.14.0 | MIT OR Apache-2.0 | 126, 8, 62
-[url](https://crates.io/crates/url/2.5.9) | 2.5.9 | MIT OR Apache-2.0 | 8, 70
-[urlpattern](https://crates.io/crates/urlpattern/0.6.0) | 0.6.0 | MIT | 127
-[utf8_iter](https://crates.io/crates/utf8_iter/1.1.0) | 1.1.0 | Apache-2.0 OR MIT | 128, 27, 48
-[utf_types](https://crates.io/crates/utf_types/1.0.0) | 1.0.0 | Apache-2.0 OR MIT | 129, 27, 48
-[uuid](https://crates.io/crates/uuid/1.30.0) | 1.30.0 | Apache-2.0 OR MIT | 8, 130
+[typenum](https://crates.io/crates/typenum/1.20.1) | 1.20.1 | MIT OR Apache-2.0 | 123, 124, 125
+[unicode-ident](https://crates.io/crates/unicode-ident/1.0.27) | 1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 | 7, 3, 126
+[unicode-segmentation](https://crates.io/crates/unicode-segmentation/1.14.0) | 1.14.0 | MIT OR Apache-2.0 | 127, 8, 63
+[url](https://crates.io/crates/url/2.5.9) | 2.5.9 | MIT OR Apache-2.0 | 8, 71
+[urlpattern](https://crates.io/crates/urlpattern/0.6.0) | 0.6.0 | MIT | 128
+[utf8_iter](https://crates.io/crates/utf8_iter/1.1.0) | 1.1.0 | Apache-2.0 OR MIT | 129, 28, 49
+[utf_types](https://crates.io/crates/utf_types/1.0.0) | 1.0.0 | Apache-2.0 OR MIT | 130, 28, 49
+[uuid](https://crates.io/crates/uuid/1.30.0) | 1.30.0 | Apache-2.0 OR MIT | 8, 131
 [walkdir](https://crates.io/crates/walkdir/2.5.1) | 2.5.1 | Unlicense/MIT | 4, 5
-[web-time](https://crates.io/crates/web-time/1.1.0) | 1.1.0 | MIT OR Apache-2.0 | 131, 132
-[web_atoms](https://crates.io/crates/web_atoms/0.3.0) | 0.3.0 | MIT OR Apache-2.0 | 8, 63
+[web-time](https://crates.io/crates/web-time/1.1.0) | 1.1.0 | MIT OR Apache-2.0 | 132, 133
+[web_atoms](https://crates.io/crates/web_atoms/0.3.0) | 0.3.0 | MIT OR Apache-2.0 | 8, 64
 [webview2-com](https://crates.io/crates/webview2-com/0.39.1) | 0.39.1 | MIT | See linked package
 [webview2-com-macros](https://crates.io/crates/webview2-com-macros/0.8.1) | 0.8.1 | MIT | See linked package
 [webview2-com-sys](https://crates.io/crates/webview2-com-sys/0.39.1) | 0.39.1 | MIT | See linked package
-[winapi-util](https://crates.io/crates/winapi-util/0.1.11) | 0.1.11 | Unlicense OR MIT | 4, 101
-[window-vibrancy](https://crates.io/crates/window-vibrancy/0.8.1) | 0.8.1 | Apache-2.0 OR MIT | 8, 133, 134
-[windows](https://crates.io/crates/windows/0.54.0) | 0.54.0 | MIT OR Apache-2.0 | 135, 136
-[windows](https://crates.io/crates/windows/0.62.2) | 0.62.2 | MIT OR Apache-2.0 | 135, 136
-[windows-collections](https://crates.io/crates/windows-collections/0.3.2) | 0.3.2 | MIT OR Apache-2.0 | 135, 136
-[windows-core](https://crates.io/crates/windows-core/0.54.0) | 0.54.0 | MIT OR Apache-2.0 | 135, 136
-[windows-core](https://crates.io/crates/windows-core/0.62.2) | 0.62.2 | MIT OR Apache-2.0 | 135, 136
-[windows-future](https://crates.io/crates/windows-future/0.3.2) | 0.3.2 | MIT OR Apache-2.0 | 135, 136
-[windows-implement](https://crates.io/crates/windows-implement/0.60.2) | 0.60.2 | MIT OR Apache-2.0 | 135, 136
-[windows-interface](https://crates.io/crates/windows-interface/0.59.3) | 0.59.3 | MIT OR Apache-2.0 | 135, 136
-[windows-link](https://crates.io/crates/windows-link/0.101.0) | 0.101.0 | MIT OR Apache-2.0 | 135, 136
-[windows-link](https://crates.io/crates/windows-link/0.2.1) | 0.2.1 | MIT OR Apache-2.0 | 135, 136
-[windows-numerics](https://crates.io/crates/windows-numerics/0.3.1) | 0.3.1 | MIT OR Apache-2.0 | 135, 136
-[windows-result](https://crates.io/crates/windows-result/0.1.2) | 0.1.2 | MIT OR Apache-2.0 | 135, 136
-[windows-result](https://crates.io/crates/windows-result/0.4.1) | 0.4.1 | MIT OR Apache-2.0 | 135, 136
-[windows-strings](https://crates.io/crates/windows-strings/0.5.1) | 0.5.1 | MIT OR Apache-2.0 | 135, 136
-[windows-sys](https://crates.io/crates/windows-sys/0.101.0) | 0.101.0 | MIT OR Apache-2.0 | 135, 136
-[windows-sys](https://crates.io/crates/windows-sys/0.59.0) | 0.59.0 | MIT OR Apache-2.0 | 135, 136
-[windows-sys](https://crates.io/crates/windows-sys/0.61.2) | 0.61.2 | MIT OR Apache-2.0 | 135, 136
-[windows-targets](https://crates.io/crates/windows-targets/0.52.6) | 0.52.6 | MIT OR Apache-2.0 | 135, 136
-[windows-threading](https://crates.io/crates/windows-threading/0.2.1) | 0.2.1 | MIT OR Apache-2.0 | 135, 136
-[windows-version](https://crates.io/crates/windows-version/0.1.7) | 0.1.7 | MIT OR Apache-2.0 | 135, 136
-[windows_x86_64_msvc](https://crates.io/crates/windows_x86_64_msvc/0.52.6) | 0.52.6 | MIT OR Apache-2.0 | 135, 136
-[winnow](https://crates.io/crates/winnow/1.0.5) | 1.0.5 | MIT | 137
-[writeable](https://crates.io/crates/writeable/0.6.4) | 0.6.4 | Unicode-3.0 | 68
-[wry](https://crates.io/crates/wry/0.58.2) | 0.58.2 | Apache-2.0 OR MIT | 8, 138, 139
-[yoke](https://crates.io/crates/yoke/0.8.4) | 0.8.4 | Unicode-3.0 | 68
-[yoke-derive](https://crates.io/crates/yoke-derive/0.8.4) | 0.8.4 | Unicode-3.0 | 68
-[zerofrom](https://crates.io/crates/zerofrom/0.1.8) | 0.1.8 | Unicode-3.0 | 68
-[zerofrom-derive](https://crates.io/crates/zerofrom-derive/0.1.8) | 0.1.8 | Unicode-3.0 | 68
-[zerotrie](https://crates.io/crates/zerotrie/0.2.5) | 0.2.5 | Unicode-3.0 | 68
-[zerovec](https://crates.io/crates/zerovec/0.11.9) | 0.11.9 | Unicode-3.0 | 68
-[zerovec-derive](https://crates.io/crates/zerovec-derive/0.11.7) | 0.11.7 | Unicode-3.0 | 68
+[winapi-util](https://crates.io/crates/winapi-util/0.1.11) | 0.1.11 | Unlicense OR MIT | 4, 102
+[window-vibrancy](https://crates.io/crates/window-vibrancy/0.8.1) | 0.8.1 | Apache-2.0 OR MIT | 8, 134, 135
+[windows](https://crates.io/crates/windows/0.54.0) | 0.54.0 | MIT OR Apache-2.0 | 136, 137
+[windows](https://crates.io/crates/windows/0.62.2) | 0.62.2 | MIT OR Apache-2.0 | 136, 137
+[windows-collections](https://crates.io/crates/windows-collections/0.3.2) | 0.3.2 | MIT OR Apache-2.0 | 136, 137
+[windows-core](https://crates.io/crates/windows-core/0.54.0) | 0.54.0 | MIT OR Apache-2.0 | 136, 137
+[windows-core](https://crates.io/crates/windows-core/0.62.2) | 0.62.2 | MIT OR Apache-2.0 | 136, 137
+[windows-future](https://crates.io/crates/windows-future/0.3.2) | 0.3.2 | MIT OR Apache-2.0 | 136, 137
+[windows-implement](https://crates.io/crates/windows-implement/0.60.2) | 0.60.2 | MIT OR Apache-2.0 | 136, 137
+[windows-interface](https://crates.io/crates/windows-interface/0.59.3) | 0.59.3 | MIT OR Apache-2.0 | 136, 137
+[windows-link](https://crates.io/crates/windows-link/0.101.0) | 0.101.0 | MIT OR Apache-2.0 | 136, 137
+[windows-link](https://crates.io/crates/windows-link/0.2.1) | 0.2.1 | MIT OR Apache-2.0 | 136, 137
+[windows-numerics](https://crates.io/crates/windows-numerics/0.3.1) | 0.3.1 | MIT OR Apache-2.0 | 136, 137
+[windows-result](https://crates.io/crates/windows-result/0.1.2) | 0.1.2 | MIT OR Apache-2.0 | 136, 137
+[windows-result](https://crates.io/crates/windows-result/0.4.1) | 0.4.1 | MIT OR Apache-2.0 | 136, 137
+[windows-strings](https://crates.io/crates/windows-strings/0.5.1) | 0.5.1 | MIT OR Apache-2.0 | 136, 137
+[windows-sys](https://crates.io/crates/windows-sys/0.101.0) | 0.101.0 | MIT OR Apache-2.0 | 136, 137
+[windows-sys](https://crates.io/crates/windows-sys/0.59.0) | 0.59.0 | MIT OR Apache-2.0 | 136, 137
+[windows-sys](https://crates.io/crates/windows-sys/0.61.2) | 0.61.2 | MIT OR Apache-2.0 | 136, 137
+[windows-targets](https://crates.io/crates/windows-targets/0.52.6) | 0.52.6 | MIT OR Apache-2.0 | 136, 137
+[windows-threading](https://crates.io/crates/windows-threading/0.2.1) | 0.2.1 | MIT OR Apache-2.0 | 136, 137
+[windows-version](https://crates.io/crates/windows-version/0.1.7) | 0.1.7 | MIT OR Apache-2.0 | 136, 137
+[windows_x86_64_msvc](https://crates.io/crates/windows_x86_64_msvc/0.52.6) | 0.52.6 | MIT OR Apache-2.0 | 136, 137
+[winnow](https://crates.io/crates/winnow/1.0.5) | 1.0.5 | MIT | 138
+[writeable](https://crates.io/crates/writeable/0.6.4) | 0.6.4 | Unicode-3.0 | 69
+[wry](https://crates.io/crates/wry/0.58.2) | 0.58.2 | Apache-2.0 OR MIT | 8, 139, 140
+[yoke](https://crates.io/crates/yoke/0.8.4) | 0.8.4 | Unicode-3.0 | 69
+[yoke-derive](https://crates.io/crates/yoke-derive/0.8.4) | 0.8.4 | Unicode-3.0 | 69
+[zerofrom](https://crates.io/crates/zerofrom/0.1.8) | 0.1.8 | Unicode-3.0 | 69
+[zerofrom-derive](https://crates.io/crates/zerofrom-derive/0.1.8) | 0.1.8 | Unicode-3.0 | 69
+[zerotrie](https://crates.io/crates/zerotrie/0.2.5) | 0.2.5 | Unicode-3.0 | 69
+[zerovec](https://crates.io/crates/zerovec/0.11.9) | 0.11.9 | Unicode-3.0 | 69
+[zerovec-derive](https://crates.io/crates/zerovec-derive/0.11.7) | 0.11.7 | Unicode-3.0 | 69
 [zmij](https://crates.io/crates/zmij/1.0.23) | 1.0.23 | MIT | 3
 
 ## Notice 1
@@ -957,7 +958,7 @@ DEALINGS IN THE SOFTWARE.
 
 The MIT License (MIT)
 
-Copyright (c) 2025 Alice Maz, Marshall Pierce
+Copyright (c) 2015 Alice Maz
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -978,6 +979,30 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ## Notice 11
+
+The MIT License (MIT)
+
+Copyright (c) 2025 Alice Maz, Marshall Pierce
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+## Notice 12
 
 Apache License
                         Version 2.0, January 2004
@@ -1181,7 +1206,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 12
+## Notice 13
 
 Copyright (c) 2023 The Rust Project Developers
 
@@ -1209,7 +1234,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 13
+## Notice 14
 
 Copyright (c) 2014 The Rust Project Developers
 
@@ -1237,7 +1262,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 14
+## Notice 15
 
 Apache License
                         Version 2.0, January 2004
@@ -1441,7 +1466,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 15
+## Notice 16
 
 Copyright (c) 2018-2025 The RustCrypto Project Developers
 
@@ -1469,7 +1494,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 16
+## Notice 17
 
 Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
 
@@ -1491,7 +1516,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## Notice 17
+## Notice 18
 
 Apache License
 Version 2.0, January 2004
@@ -1555,7 +1580,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 18
+## Notice 19
 
 MIT License
 
@@ -1567,7 +1592,7 @@ The above copyright notice and this permission notice (including the next paragr
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## Notice 19
+## Notice 20
 
 Copyright (c) 2019 Daniel "Lokathor" Gee.
 
@@ -1581,7 +1606,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 3. This notice may not be removed or altered from any source distribution.
 
-## Notice 20
+## Notice 21
 
 Copyright (c) 2018 Carl Lerche
 
@@ -1609,7 +1634,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 21
+## Notice 22
 
 MIT License
 
@@ -1633,7 +1658,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 22
+## Notice 23
 
 Copyright (c) 2014 Alex Crichton
 
@@ -1661,7 +1686,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 23
+## Notice 24
 
 Copyright (c) 2020-2026 The RustCrypto Project Developers
 
@@ -1689,7 +1714,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 24
+## Notice 25
 
 Apache License
                         Version 2.0, January 2004
@@ -1894,7 +1919,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 25
+## Notice 26
 
 Copyright (c) 2017 Sergio Benitez
 Copyright (c) 2014 Alex Crichton
@@ -1923,7 +1948,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 26
+## Notice 27
 
 Copyright (c) 2017-2020 The Rust Project Developers
 
@@ -1951,7 +1976,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 27
+## Notice 28
 
 Apache License
                            Version 2.0, January 2004
@@ -2155,7 +2180,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 28
+## Notice 29
 
 Apache License
                            Version 2.0, January 2004
@@ -2359,7 +2384,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 29
+## Notice 30
 
 MIT License
 
@@ -2383,7 +2408,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 30
+## Notice 31
 
 The MIT License (MIT)
 
@@ -2413,7 +2438,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 31
+## Notice 32
 
 ===============================================================================
 
@@ -3009,7 +3034,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 32
+## Notice 33
 
 Copyright (c) 2021-2026 RustCrypto Developers
 
@@ -3037,7 +3062,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 33
+## Notice 34
 
 Mozilla Public License Version 2.0
 ==================================
@@ -3413,7 +3438,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   This Source Code Form is "Incompatible With Secondary Licenses", as
   defined by the Mozilla Public License, v. 2.0.
 
-## Notice 34
+## Notice 35
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -3421,7 +3446,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## Notice 35
+## Notice 36
 
 MIT License
 
@@ -3445,7 +3470,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 36
+## Notice 37
 
 The MIT License (MIT)
 
@@ -3470,7 +3495,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 37
+## Notice 38
 
 Apache License
                            Version 2.0, January 2004
@@ -3674,7 +3699,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 38
+## Notice 39
 
 Copyright (c) 2024 Jacob Pratt et al.
 
@@ -3696,7 +3721,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 39
+## Notice 40
 
 The MIT License (MIT)
 
@@ -3720,7 +3745,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 40
+## Notice 41
 
 Copyright (c) 2017-2025 RustCrypto Developers
 Copyright (c) 2017 Artyom Pavlov
@@ -3749,7 +3774,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 41
+## Notice 42
 
 Apache License
                         Version 2.0, January 2004
@@ -3926,7 +3951,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    incurred by, or claims asserted against, such Contributor by reason
    of your accepting any such warranty or additional liability.
 
-## Notice 42
+## Notice 43
 
 Copyright (c) 2018-2019 dirs-rs contributors
 
@@ -3948,7 +3973,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 43
+## Notice 44
 
 MIT License
 
@@ -3978,7 +4003,7 @@ This project contains portions of code and architectural concepts originally
 derived from the "nipper" project (https://github.com/importcjj/nipper), 
 developed by Chen Jiaju, licensed under the MIT License and the Apache License 2.0 (dual licensed).
 
-## Notice 44
+## Notice 45
 
 rust-lang/libm as a whole is available for use under the MIT license:
 
@@ -4032,7 +4057,7 @@ and labelled as such in comments in the individual source files. All
 have been licensed under extremely permissive terms.
 ------------------------------------------------------------------------------
 
-## Notice 45
+## Notice 46
 
 Mozilla Public License Version 2.0
 ==================================
@@ -4408,7 +4433,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   This Source Code Form is "Incompatible With Secondary Licenses", as
   defined by the Mozilla Public License, v. 2.0.
 
-## Notice 46
+## Notice 47
 
 Creative Commons Legal Code
 
@@ -4532,7 +4557,7 @@ express Statement of Purpose.
     party to this document and has no duty or obligation with respect to
     this CC0 or use of the Work.
 
-## Notice 47
+## Notice 48
 
 encoding_rs is copyright Mozilla Foundation.
 
@@ -4552,7 +4577,7 @@ source code, are licensed under the BSD 3-Clause License
 Test code within encoding_rs is dedicated to the Public Domain when so
 designated (see the individual files for PD/CC0-dedicated sections).
 
-## Notice 48
+## Notice 49
 
 Copyright Mozilla Foundation
 
@@ -4580,7 +4605,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 49
+## Notice 50
 
 Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).
 
@@ -4609,7 +4634,7 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-## Notice 50
+## Notice 51
 
 Copyright (c) 2016--2023
 
@@ -4637,7 +4662,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 51
+## Notice 52
 
 Copyright 2022 Dietrich Epp
 
@@ -4659,7 +4684,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 52
+## Notice 53
 
 Apache License
                            Version 2.0, January 2004
@@ -4838,7 +4863,7 @@ Apache License
 
    END OF TERMS AND CONDITIONS
 
-## Notice 53
+## Notice 54
 
 MIT License
 
@@ -4866,7 +4891,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 54
+## Notice 55
 
 Copyright (c) 2014-2026 Alex Crichton
 
@@ -4894,7 +4919,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 55
+## Notice 56
 
 Copyright (c) 2017 Contributors
 
@@ -4922,7 +4947,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 56
+## Notice 57
 
 Copyright (c) 2024 Orson Peters
 
@@ -4944,7 +4969,7 @@ the following restrictions:
 
 3. This notice may not be removed or altered from any source distribution.
 
-## Notice 57
+## Notice 58
 
 Copyright (c) 2013-2016 The rust-url developers
 
@@ -4972,7 +4997,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 58
+## Notice 59
 
 Apache License
                         Version 2.0, January 2004
@@ -5176,7 +5201,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 59
+## Notice 60
 
 Copyright (c) 2018-2025 The rust-random Project Developers
 Copyright (c) 2014 The Rust Project Developers
@@ -5205,7 +5230,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 60
+## Notice 61
 
 Copyright (c) 2018-2026 The rust-random Project Developers
 Copyright (c) 2014 The Rust Project Developers
@@ -5234,7 +5259,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 61
+## Notice 62
 
 Copyright (c) 2016 Amanieu d'Antras
 
@@ -5262,7 +5287,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 62
+## Notice 63
 
 Copyright (c) 2015 The Rust Project Developers
 
@@ -5290,7 +5315,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 63
+## Notice 64
 
 Copyright (c) 2014 The html5ever Project Developers
 
@@ -5318,7 +5343,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 64
+## Notice 65
 
 Apache License
                         Version 2.0, January 2004
@@ -5522,7 +5547,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 65
+## Notice 66
 
 Copyright (c) 2017 http-rs authors
 
@@ -5550,7 +5575,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 66
+## Notice 67
 
 Copyright (c) 2022-2026 The RustCrypto Project Developers
 
@@ -5578,7 +5603,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 67
+## Notice 68
 
 MIT License
 
@@ -5602,7 +5627,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 68
+## Notice 69
 
 UNICODE LICENSE V3
 
@@ -5651,7 +5676,7 @@ SPDX-License-Identifier: Unicode-3.0
 Portions of ICU4X may have been adapted from ICU4C and/or ICU4J.
 ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation and others.
 
-## Notice 69
+## Notice 70
 
 MIT License
 
@@ -5673,7 +5698,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 70
+## Notice 71
 
 Copyright (c) 2013-2025 The rust-url developers
 
@@ -5701,7 +5726,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 71
+## Notice 72
 
 Copyright (c) The rust-url developers
 
@@ -5729,7 +5754,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 72
+## Notice 73
 
 Copyright (c) 2016--2017
 
@@ -5757,7 +5782,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 73
+## Notice 74
 
 MIT License
 
@@ -5781,7 +5806,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 74
+## Notice 75
 
 MIT License
 
@@ -5805,7 +5830,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 75
+## Notice 76
 
 Apache License
                            Version 2.0, January 2004
@@ -6009,7 +6034,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 76
+## Notice 77
 
 MIT License
 
@@ -6033,7 +6058,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 77
+## Notice 78
 
 Copyright (c) 2017 Pyfisch
 
@@ -6055,7 +6080,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## Notice 78
+## Notice 79
 
 Copyright (c) The Rust Project Developers
 
@@ -6083,7 +6108,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 79
+## Notice 80
 
 Copyright (c) 2016 The Rust Project Developers
 
@@ -6111,7 +6136,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 80
+## Notice 81
 
 Copyright (c) 2014 Sean McArthur
 
@@ -6133,34 +6158,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## Notice 81
-
-MIT License
-
-Copyright 2013-2014 RAD Game Tools and Valve Software
-Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
-Copyright (c) 2017 Frommi
-Copyright (c) 2017-2024 oyvindln
-
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
 ## Notice 82
 
 MIT License
@@ -6169,6 +6166,7 @@ Copyright 2013-2014 RAD Game Tools and Valve Software
 Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
 Copyright (c) 2017 Frommi
 Copyright (c) 2017-2024 oyvindln
+
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -6190,6 +6188,33 @@ SOFTWARE.
 
 ## Notice 83
 
+MIT License
+
+Copyright 2013-2014 RAD Game Tools and Valve Software
+Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+Copyright (c) 2017 Frommi
+Copyright (c) 2017-2024 oyvindln
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Notice 84
+
 Copyright 2013-2014 RAD Game Tools and Valve Software
 Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
 Copyright (c) 2020 Frommi
@@ -6205,7 +6230,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 3. This notice may not be removed or altered from any source distribution.
 
-## Notice 84
+## Notice 85
 
 MIT License
 
@@ -6229,7 +6254,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 85
+## Notice 86
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -6251,7 +6276,7 @@ PackageDownloadLocation: git+https://github.com/tauri-apps/muda.git
 PackageDownloadLocation: git+ssh://github.com/tauri-apps/muda.git
 Creator: Person: Daniel Thompson-Yvetot
 
-## Notice 86
+## Notice 87
 
 Copyright Mozilla Foundation
 
@@ -6269,7 +6294,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the Licenses for the specific language governing permissions and
 limitations under the Licenses.
 
-## Notice 87
+## Notice 88
 
 Copyright (c) 2015 Jonathan Reem
 
@@ -6297,7 +6322,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 88
+## Notice 89
 
 Copyright (c) Jacob Pratt
 
@@ -6319,7 +6344,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 89
+## Notice 90
 
 Mozilla Public License Version 2.0
 ==================================
@@ -6695,7 +6720,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   This Source Code Form is "Incompatible With Secondary Licenses", as
   defined by the Mozilla Public License, v. 2.0.
 
-## Notice 90
+## Notice 91
 
 The MIT License (MIT)
 
@@ -6718,7 +6743,7 @@ COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## Notice 91
+## Notice 92
 
 Copyright (c) 2015 Edward Barnard
 
@@ -6740,7 +6765,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 92
+## Notice 93
 
 Copyright (c) 2015 nwin
 
@@ -6768,7 +6793,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 93
+## Notice 94
 
 Apache License
                            Version 2.0, January 2004
@@ -6972,7 +6997,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 94
+## Notice 95
 
 Copyright (c) 2023 Jacob Pratt et al.
 
@@ -6994,7 +7019,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 95
+## Notice 96
 
 MIT License
 
@@ -7018,7 +7043,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 96
+## Notice 97
 
 The MIT License (MIT)
 
@@ -7044,7 +7069,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## Notice 97
+## Notice 98
 
 MIT License
 
@@ -7068,7 +7093,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 98
+## Notice 99
 
 Copyright (c) 2020 Osspial
 
@@ -7082,7 +7107,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 
 3. This notice may not be removed or altered from any source distribution.
 
-## Notice 99
+## Notice 100
 
 MIT License
 
@@ -7106,7 +7131,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 100
+## Notice 101
 
 Apache License
                            Version 2.0, January 2004
@@ -7310,7 +7335,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 101
+## Notice 102
 
 The MIT License (MIT)
 
@@ -7334,7 +7359,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## Notice 102
+## Notice 103
 
 MIT License
 
@@ -7358,7 +7383,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 103
+## Notice 104
 
 Copyright (c) 2016-2019 Ulrik Sverdrup "bluss" and scopeguard developers
 
@@ -7386,7 +7411,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 104
+## Notice 105
 
 Apache License
                            Version 2.0, January 2004
@@ -7590,7 +7615,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 105
+## Notice 106
 
 Copyright (c) Individual contributors
 
@@ -7612,7 +7637,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 106
+## Notice 107
 
 Copyright (c) 2015
 
@@ -7640,7 +7665,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 107
+## Notice 108
 
 MIT License
 
@@ -7664,7 +7689,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 108
+## Notice 109
 
 Copyright (c) 2016-2026 The RustCrypto Project Developers
 Copyright (c) 2016 Artyom Pavlov
@@ -7695,7 +7720,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 109
+## Notice 110
 
 MIT License
 
@@ -7719,7 +7744,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 110
+## Notice 111
 
 Copyright 2012-2016 The Rust Project Developers.
 Copyright 2016-2026 Frank Denis.
@@ -7729,7 +7754,7 @@ http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
 <LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
 option.
 
-## Notice 111
+## Notice 112
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -7749,7 +7774,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 112
+## Notice 113
 
 Copyright (c) 2018 The Servo Project Developers
 
@@ -7777,7 +7802,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 113
+## Notice 114
 
 Copyright (c) 2017 Robert Grosse
 
@@ -7805,7 +7830,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 114
+## Notice 115
 
 Copyright (c) 2012-2013 Mozilla Foundation
 
@@ -7833,7 +7858,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 115
+## Notice 116
 
 The MIT License (MIT)
 
@@ -7859,7 +7884,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 116
+## Notice 117
 
 Copyright 2016 Nika Layzell
 
@@ -7869,7 +7894,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## Notice 117
+## Notice 118
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -7890,7 +7915,7 @@ PackageDownloadLocation: git+https://github.com/tauri-apps/tao.git
 PackageDownloadLocation: git+ssh://github.com/tauri-apps/tao.git
 Creator: Person: Daniel Thompson-Yvetot
 
-## Notice 118
+## Notice 119
 
 MIT License
 
@@ -7914,7 +7939,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 119
+## Notice 120
 
 Copyright (c) 2015 Keegan McAllister
 
@@ -7942,7 +7967,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 120
+## Notice 121
 
 Copyright (c) Jacob Pratt et al.
 
@@ -7964,7 +7989,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 121
+## Notice 122
 
 MIT License
 
@@ -7988,11 +8013,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 122
+## Notice 123
 
 MIT OR Apache-2.0
 
-## Notice 123
+## Notice 124
 
 Apache License
                         Version 2.0, January 2004
@@ -8196,7 +8221,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Notice 124
+## Notice 125
 
 The MIT License (MIT)
 
@@ -8220,7 +8245,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 125
+## Notice 126
 
 UNICODE LICENSE V3
 
@@ -8262,7 +8287,7 @@ not be used in advertising or otherwise to promote the sale, use or other
 dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 
-## Notice 126
+## Notice 127
 
 Licensed under the Apache License, Version 2.0
 <LICENSE-APACHE or
@@ -8272,7 +8297,7 @@ at your option. All files in the project carrying such
 notice may not be copied, modified, or distributed except
 according to those terms.
 
-## Notice 127
+## Notice 128
 
 MIT License
 
@@ -8296,7 +8321,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 128
+## Notice 129
 
 Copyright Mozilla Foundation
 
@@ -8341,7 +8366,7 @@ licensed under the Apache License, Version 2.0 <LICENSE-APACHE> or
 <http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
 <LICENSE-MIT> or <http://opensource.org/licenses/MIT>, at your option.
 
-## Notice 129
+## Notice 130
 
 Copyright Mozilla Foundation
 
@@ -8364,7 +8389,7 @@ limitations under the Licenses.
 Test code is dedicated to the Public Domain when so designated (see
 the individual files for PD/CC0-dedicated sections).
 
-## Notice 130
+## Notice 131
 
 Copyright (c) 2014 The Rust Project Developers
 Copyright (c) 2018 Ashley Mannix, Christopher Armstrong, Dylan DPC, Hunar Roop Kahlon
@@ -8393,7 +8418,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-## Notice 131
+## Notice 132
 
 Apache License
                            Version 2.0, January 2004
@@ -8597,7 +8622,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 132
+## Notice 133
 
 MIT License
 
@@ -8621,7 +8646,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 133
+## Notice 134
 
 MIT License
 
@@ -8645,7 +8670,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 134
+## Notice 135
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0
@@ -8667,7 +8692,7 @@ PackageDownloadLocation: git+https://github.com/tauri-apps/window-vibrancy.git
 PackageDownloadLocation: git+ssh://github.com/tauri-apps/window-vibrancy.git
 Creator: Person: Daniel Thompson-Yvetot
 
-## Notice 135
+## Notice 136
 
 Apache License
                            Version 2.0, January 2004
@@ -8871,7 +8896,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## Notice 136
+## Notice 137
 
 MIT License
 
@@ -8895,7 +8920,7 @@ MIT License
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
 
-## Notice 137
+## Notice 138
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -8916,7 +8941,7 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## Notice 138
+## Notice 139
 
 MIT License
 
@@ -8940,7 +8965,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Notice 139
+## Notice 140
 
 SPDXVersion: SPDX-2.1
 DataLicense: CC0-1.0

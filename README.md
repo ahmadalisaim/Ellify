@@ -1,31 +1,29 @@
 # Ellify
-**A private listening room for Windows, Android and the web.**
 
-[Open the web player](https://ahmadalisaim.github.io/Ellify/) · [Downloads](https://github.com/ahmadalisaim/Ellify/releases)
+A local-first music player for Windows, Android and the web. Bring your own authorized audio files or connect to a personal music server. No catalogue, account or advertising is bundled.
 
-Bring your own authorized audio files. Ellify does not require an account, upload your tracks, or include a music catalogue. Add a few files, play one, and use the track menu to queue it or save it to a playlist.
+**[Open the web player](https://ahmadalisaim.github.io/Ellify/) · [Get the Windows installer and Android APK](https://github.com/ahmadalisaim/Ellify/releases/latest) · [Feature and platform comparison](FEATURES.md)**
 
-## Listening
-- Search your library, create playlists, mark favorites, and rearrange your Up next queue.
-- Play/pause, seek, skip, shuffle, repeat one or all. A desktop sleep timer pauses playback after a chosen interval. Compatible browsers expose system playback controls.
-- Windows: a Tauri 2 shell with a native Rust player (Rodio/Symphonia and the Windows audio device), native multi-file/folder picker, and Lofty tag extraction. Reads supported MP3, FLAC, WAV and other supported containers from their existing locations without copying the recordings. The index lives in the app data directory. Moving a file may require reimporting it.
-- Web: responsive local player backed by browser audio and IndexedDB. Selected files are copied into this browser's storage to support playback after refresh. Browser imports accept up to 256 MiB per track (use the native version for larger files). Basic ID3 and FLAC tags are read locally; other files use their names. Codec support and storage quota depend on the browser; clearing site data removes imported copies and preferences. Storage may be evicted by the browser. The Windows Playwright WebKit test engine rejects local Blob audio URLs even outside Ellify: library management works, but use Edge/Chrome or the native app if your browser reports playback unsupported. Physical Safari playback has not been verified. The hosted web UI requires connectivity to load on a fresh visit.
-- Android: offline app containing the same web interface and Android's document picker. See [Android build and storage details](android/README.md).
-- “Remove from library” never deletes the source recording. Queue, favorites, playlist names and settings stay on the device. No telemetry or media-fetching service.
+Choose **Add music**, select local audio, then pick a track. The **Tools** menu contains Sound Studio, Explore, lyrics/artwork, playlist files, sleep timer, and personal server access. Discovery is based on your library. Windows and supported browsers can crossfade tracks and run the ten-band EQ; Android uses its own device-supported effects.
 
-## Build
-Web: serve the contents of `web/` with any static HTTPS server, or use `npx http-server web` for local development. No runtime npm libraries, no external scripts, fonts or embedded music.
-Windows: install the Tauri 2 Windows prerequisites (Rust MSVC, Visual Studio C++ Build Tools, WebView2) and Node 22+, then run:
+- **Windows:** Tauri 2 and Rust, native file/folder selection and playback; local tracks referenced in place. The x64 NSIS installer is not Authenticode-signed. A missing WebView2 runtime can require network access during setup.
+- **Web:** static responsive player, no runtime npm dependencies. Selected tracks are copied into browser storage (256 MiB/track limit, quota dependent). Clear site data only if you no longer need these local copies. Compatible secure browsers can cache the app shell for offline reopening after the first visit.
+- **Android:** Android 7+, native audio service with media session, file picker and private music copies, and bundled offline user interface. Review [Android details](android/README.md). No physical device testing is implied.
+- **Optional network:** local files do not leave the device. Source connections are explicit and use your own HTTPS server. Windows/web can also check public GitHub release information on request. The Android native app does not request internet access.
+
+## Build and test
+
+For the web, serve `web/` at an HTTPS origin or localhost. For Windows, install Tauri 2 Windows prerequisites (Rust MSVC, Visual Studio C++ Build Tools, WebView2) and Node 22+, then:
+
 ```sh
 npm ci
 npm test
+cargo test --release --locked --manifest-path src-tauri/Cargo.toml
 npm run desktop
 ```
-The installer is built in `src-tauri/target/release/bundle/nsis/`. The standalone installer is not Authenticode-signed. To run locally with a Windows window without installing: `npm exec tauri dev`.
-Browser tests: `npx playwright install chromium webkit`, then `node tests/browser.mjs`. They use generated **silent** WAV data, not recorded music. Never commit your audio, private library, credentials or signing keys.
-Windows licenses: see `notices/`. Rust and JS versions are recorded in Cargo.lock and package-lock.json.
 
-## Origin and scope
-[1-wave](https://github.com/xskysharma/1-wave) by Aakash Sharma (GPL-3.0) is the user-requested feature reference. Ellify has its own code, artwork and UI; this repository does not redistribute 1-wave binaries, media or service integrations. This is a local-library player, not a feature-complete port: no third-party catalogue scraping or downloads, cloud playlists, radio catalogue, USB-DAC exclusive mode, crossfade, external lyrics or equalizer in this release. Native player uses the system's chosen playback device and normal mixer. No bit-perfect output claim.
+The installer is built in `src-tauri/target/release/bundle/nsis/`. For a desktop development session use `npm exec tauri dev`. For browser tests install Playwright Chromium/WebKit and run `node tests/browser.mjs`; focused module browser tests are under `tests/`. Tests do not download music. See `notices/` for dependency licenses.
 
-Code is distributed under GPL-3.0-only; see [LICENSE](LICENSE). Third-party software retains its applicable licenses.
+## Origin
+
+[1-wave](https://github.com/xskysharma/1-wave) by Aakash Sharma is the GPL-3.0 feature reference. Ellify is an independent implementation with original code and artwork, not a feature-complete fork. It does not redistribute upstream binaries or audio. See [FEATURES.md](FEATURES.md) for what differs, including online catalogues and direct USB DAC output. Ellify code is [GPL-3.0-only](LICENSE); third-party software retains its applicable licenses.

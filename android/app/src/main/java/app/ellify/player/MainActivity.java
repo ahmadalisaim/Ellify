@@ -28,6 +28,9 @@ import java.util.Collections;
 /** Offline reader for Ellify's shared player, not a remote website or general browser. */
 public final class MainActivity extends Activity {
     private static final int PICK_AUDIO = 17;
+    private static final int PICK_NATIVE = 18;
+    private String nativeRequest;
+    private AndroidBridge bridge;
     private static final int SURFACE = Color.rgb(19, 23, 19);
     private WebView player;
     private ValueCallback<Uri[]> pending;
@@ -53,8 +56,8 @@ public final class MainActivity extends Activity {
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
         settings.setAllowFileAccess(false);
-        // File chooser URIs are supplied by the system picker, not by a JS bridge.
-        settings.setAllowContentAccess(true);
+        // Native imports use ContentResolver only for explicit system-picker selections.
+        settings.setAllowContentAccess(false);
         settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         settings.setJavaScriptCanOpenWindowsAutomatically(false);
         settings.setSupportMultipleWindows(false);
@@ -74,7 +77,7 @@ public final class MainActivity extends Activity {
                     String encoding = (mime.startsWith("text/") || mime.contains("javascript")
                         || mime.contains("json") || mime.contains("svg")) ? "UTF-8" : null;
                     return new WebResourceResponse(mime, encoding, 200, "OK",
-                        Collections.singletonMap("Cache-Control", "no-store"), getAssets().open(key));
+                        assetHeaders(), getAssets().open(key));
                 } catch (IOException missing) { return unavailable(); }
             }
         });
@@ -100,7 +103,25 @@ public final class MainActivity extends Activity {
                 return true;
             }
         });
-        player.loadUrl(AssetPolicy.HOME);
+        bridge=new AndroidBridge(this); player.addJavascriptInterface(bridge,"EllifyNative"); player.loadUrl(AssetPolicy.HOME);
+    }
+    private static java.util.Map<String,String> assetHeaders() {
+        java.util.Map<String,String> h=new java.util.HashMap<>();
+        h.put("Cache-Control","no-store");
+        h.put("Content-Security-Policy","default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'");
+        return h;
+    }
+    void deliverNative(String key,org.json.JSONObject result) {
+        if(player!=null&&player.getUrl()!=null&&isHome(Uri.parse(player.getUrl()))) player.evaluateJavascript("globalThis.__ellifyAndroidResult?.("+org.json.JSONObject.quote(key)+","+result.toString()+")",null);
+    }
+    void pickNative(String key) {
+        if(nativeRequest!=null){bridge.reply(key,null,"Picker already open");return;}
+        nativeRequest=key;
+        Intent i=new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        i.addCategory(Intent.CATEGORY_OPENABLE);
+        i.setType("*/*");i.putExtra(Intent.EXTRA_MIME_TYPES,new String[]{"audio/*","application/ogg","application/flac"});
+        i.putExtra(Intent.EXTRA_ALLOW_MULTIPLE,true);i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        try{startActivityForResult(i,PICK_NATIVE);}catch(ActivityNotFoundException e){nativeRequest=null;bridge.reply(key,null,"No audio document picker is available");}
     }
     private static boolean isHome(Uri u) {
         return u != null && AssetPolicy.HOME.equals(u.buildUpon().fragment(null).build().toString());
@@ -115,7 +136,7 @@ public final class MainActivity extends Activity {
     }
     @Override public void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode != PICK_AUDIO) return;
+        if (requestCode != PICK_AUDIO && requestCode != PICK_NATIVE) return;
         LinkedHashSet<Uri> picks = new LinkedHashSet<>();
         if (resultCode == RESULT_OK && data != null) {
             ClipData clips = data.getClipData();
@@ -123,7 +144,7 @@ public final class MainActivity extends Activity {
                 addPick(picks, clips.getItemAt(i).getUri());
             addPick(picks, data.getData());
         }
-        finishPick(picks.isEmpty() ? null : picks.toArray(new Uri[0]));
+        if(requestCode==PICK_NATIVE){String key=nativeRequest;nativeRequest=null;if(key!=null)bridge.imported(key,new java.util.ArrayList<>(picks));return;} finishPick(picks.isEmpty() ? null : picks.toArray(new Uri[0]));
     }
     private void finishPick(Uri[] items) {
         ValueCallback<Uri[]> cb = pending;
@@ -134,7 +155,7 @@ public final class MainActivity extends Activity {
         finishPick(null);
         if (player != null) {
             player.stopLoading();
-            player.setWebChromeClient(null);
+            player.setWebChromeClient(null); player.removeJavascriptInterface("EllifyNative"); if(bridge!=null)bridge.close();
             player.destroy();
             player = null;
         }

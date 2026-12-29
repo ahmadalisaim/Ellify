@@ -37,104 +37,13 @@ struct Status {
     position: f64,
     duration: f64,
 }
-enum Job {
-    Start(String, PathBuf),
-    Pause,
-    Resume,
-    Seek(f64),
-    Volume(f32),
-    Stop,
-    Status,
-}
-struct Audio(mpsc::Sender<(Job, mpsc::Sender<Result<Status, String>>)>);
-impl Audio {
-    fn new() -> Self {
-        let (tx, rx) = mpsc::channel::<(Job, mpsc::Sender<Result<Status, String>>)>();
-        std::thread::spawn(move || {
-            let mut output = None;
-            let mut sink: Option<Sink> = None;
-            let mut state = Status::default();
-            let mut vol = 0.8;
-            while let Ok((job, reply)) = rx.recv() {
-                let res = (|| -> Result<(), String> {
-                    match job {
-                        Job::Start(id, path) => {
-                            let file=File::open(path).map_err(|_|"This file is missing or unreadable. Add it again from its current location.")?;
-                            let decoder = Decoder::try_from(file)
-                                .map_err(|_| "This recording could not be decoded.")?;
-                            let dur = decoder.total_duration().unwrap_or_default().as_secs_f64();
-                            if output.is_none() {
-                                output=Some(OutputStreamBuilder::open_default_stream().map_err(|_|"No audio output is available. Connect a playback device and try again.")?);
-                            }
-                            let next = Sink::connect_new(output.as_ref().unwrap().mixer());
-                            next.pause();
-                            next.set_volume(vol);
-                            if let Some(old) = sink.take() {
-                                old.stop();
-                            }
-                            next.append(decoder);
-                            next.play();
-                            sink = Some(next);
-                            state = Status {
-                                id: Some(id),
-                                duration: dur,
-                                ..Default::default()
-                            };
-                        }
-                        Job::Pause => {
-                            if let Some(s) = &sink {
-                                s.pause();
-                            }
-                        }
-                        Job::Resume => {
-                            if let Some(s) = &sink {
-                                s.play();
-                            }
-                        }
-                        Job::Seek(p) => {
-                            if !p.is_finite() || p < 0. {
-                                return Err("Invalid seek time.".into());
-                            }
-                            if let Some(s) = &sink {
-                                s.try_seek(Duration::from_secs_f64(p.min(864000.)))
-                                    .map_err(|_| "This file does not support seeking.")?;
-                            }
-                        }
-                        Job::Volume(v) => {
-                            if !v.is_finite() {
-                                return Err("Invalid volume.".into());
-                            }
-                            vol = v.clamp(0., 1.);
-                            if let Some(s) = &sink {
-                                s.set_volume(vol);
-                            }
-                        }
-                        Job::Stop => {
-                            if let Some(s) = sink.take() {
-                                s.stop();
-                            }
-                            state = Status::default();
-                        }
-                        Job::Status => {}
-                    };
-                    Ok(())
-                })();
-                if let Some(s) = &sink {
-                    state.ended = s.empty();
-                    state.playing = !s.is_paused() && !state.ended;
-                    state.position = s.get_pos().as_secs_f64();
-                }
-                let _ = reply.send(res.map(|_| state.clone()));
-            }
-        });
-        Self(tx)
-    }
-    fn ask(&self, j: Job) -> Result<Status, String> {
-        let (t, r) = mpsc::channel();
-        self.0.send((j, t)).map_err(|_| "Player unavailable.")?;
-        r.recv_timeout(Duration::from_secs(8))
-            .map_err(|_| "Player did not respond.".to_string())?
-    }
+mod audio;
+mod dsp;
+mod extras;
+use audio::{Audio, Job};
+#[tauri::command]
+fn studio(settings: dsp::Settings, audio: State<Audio>) -> Result<(), String> {
+    audio.ask(Job::Studio(settings)).map(|_| ())
 }
 struct Library {
     entries: Mutex<Entries>,
@@ -311,7 +220,7 @@ fn playback(
                 .ok_or("Track not in library.")?
                 .path
                 .clone();
-            Job::Start(id, path)
+            Job::Start(id, path, value)
         }
         "pause" => Job::Pause,
         "resume" => Job::Resume,
@@ -322,6 +231,52 @@ fn playback(
         _ => return Err("Unknown playback action.".into()),
     };
     audio.ask(job)
+}
+#[tauri::command]
+async fn export_local(id: String, state: tauri::State<'_, Library>) -> Result<bool, String> {
+    let source = state
+        .entries
+        .lock()
+        .map_err(|_| "Library busy.")?
+        .get(&id)
+        .ok_or("Track not in library.")?
+        .path
+        .clone();
+    let source = std::path::PathBuf::from(source);
+    let name = source
+        .file_name()
+        .and_then(|n| n.to_str())
+        .unwrap_or("Track")
+        .to_string();
+    let Some(target) = rfd::AsyncFileDialog::new()
+        .set_title("Save a copy of original audio")
+        .set_file_name(name)
+        .save_file()
+        .await
+    else {
+        return Ok(false);
+    };
+    let dest = target.path().to_path_buf();
+    tauri::async_runtime::spawn_blocking(move || {
+        let path = source
+            .canonicalize()
+            .map_err(|_| "Original file unavailable.")?;
+        if dest.exists() && dest.canonicalize().ok().as_ref() == Some(&path) {
+            return Err("Choose a different destination.".to_string());
+        }
+        std::fs::copy(path, dest).map_err(|_| "Could not save the selected copy.".to_string())?;
+        Ok(true)
+    })
+    .await
+    .map_err(|_| "File copy unavailable.")?
+}
+#[tauri::command]
+fn open_release() -> Result<(), String> {
+    std::process::Command::new("explorer.exe")
+        .arg("https://github.com/ahmadalisaim/Ellify/releases/latest")
+        .spawn()
+        .map(|_| ())
+        .map_err(|_| "Unable to open the release page.".to_string())
 }
 fn main() {
     tauri::Builder::default()
@@ -352,6 +307,10 @@ fn main() {
             library,
             import_music,
             forget_track,
+            studio,
+            extras::track_extras,
+            export_local,
+            open_release,
             playback
         ])
         .run(tauri::generate_context!())

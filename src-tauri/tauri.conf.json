@@ -1,6 +1,6 @@
 {
   "productName": "Ellify",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "identifier": "io.github.ahmadalisaim.ellify",
   "build": {
     "frontendDist": "../web"
@@ -16,7 +16,7 @@
       }
     ],
     "security": {
-      "csp": "default-src 'self'; style-src 'self'; script-src 'self'; connect-src ipc: http://ipc.localhost 'self'; img-src 'self' blob: data:; media-src 'self' blob:"
+      "csp": "default-src 'self'; style-src 'self'; script-src 'self'; connect-src ipc: http://ipc.localhost 'self' https:; img-src 'self' blob: data:; media-src 'self' blob:"
     },
     "withGlobalTauri": true
   },

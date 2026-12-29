@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+globalThis.location={origin:'https://appassets.androidplatform.net'};
+let calls=[];
+globalThis.EllifyNative={ready:()=>true,request(id,command,raw){const a=JSON.parse(raw);calls.push({command,args:a});queueMicrotask(()=>globalThis.__ellifyAndroidResult(id,{value:command==='legacy_begin'?true:command==='legacy_finish'?a.track:true,error:null}))}};
+const {createAndroidTransport}=await import('../../web/android-transport.js');
+const t=createAndroidTransport();assert(t.capabilities.background);await t.syncQueue(['a','b'],2,true);assert.equal(calls[0].command,'queue');
+const b=new Blob([new Uint8Array(500000)],{type:'audio/wav'}),track={id:'11111111-1111-4111-8111-111111111111',title:'Synthetic silence'};
+const output=await t.importLegacy(track,b);assert.equal(output.id,track.id);const chunks=calls.filter(c=>c.command==='legacy_chunk');assert.equal(chunks.length,3);assert(chunks.every(c=>c.args.data.length<=262144));assert.equal(chunks.reduce((n,c)=>n+Buffer.from(c.args.data,'base64').length,0),b.size);assert.equal(calls.at(-1).command,'legacy_finish');let cancelSeen=false;globalThis.EllifyNative.request=(id,cmd,raw)=>{if(cmd==='legacy_cancel')cancelSeen=true;queueMicrotask(()=>globalThis.__ellifyAndroidResult(id,{value:true,error:cmd==='legacy_chunk'?'Synthetic storage failure':null}))};await assert.rejects(t.importLegacy(track,b),/storage failure/);assert(cancelSeen);
+let chunkSeen=false;globalThis.EllifyNative.request=(id,cmd,raw)=>{if(cmd==='legacy_chunk')chunkSeen=true;queueMicrotask(()=>globalThis.__ellifyAndroidResult(id,{value:cmd==='legacy_begin'?false:cmd==='library'?[track]:true,error:null}))};assert.equal((await t.importLegacy(track,b)).id,track.id);assert(!chunkSeen);
+location.origin='https://example.invalid';assert.equal(createAndroidTransport(),null);
+console.log('PASS: native transport origin gate, queue contract and bounded idempotent migration transfer');

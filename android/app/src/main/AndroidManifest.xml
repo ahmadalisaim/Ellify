@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Local-only. No network, media-library, or broad storage permissions. -->
+    <application android:allowBackup="false" android:usesCleartextTraffic="false"
+        android:label="Ellify" android:icon="@drawable/ic_ellify"
+        android:roundIcon="@drawable/ic_ellify" android:theme="@style/AppTheme">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

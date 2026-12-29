@@ -1,0 +1,8 @@
+// Read bounded, local metadata only. Unknown/tagless files retain their file name.
+const u32=(a,i)=>new DataView(a.buffer,a.byteOffset+i,4).getUint32(0),le=(a,i)=>new DataView(a.buffer,a.byteOffset+i,4).getUint32(0,true);
+const bits=(a,i)=>(a[i]&127)*2097152+(a[i+1]&127)*16384+(a[i+2]&127)*128+(a[i+3]&127);
+const text=(a,enc='utf-8')=>new TextDecoder(enc).decode(a).replace(/\0.*$/s,'').trim().slice(0,512);
+export async function readTags(f){const a=new Uint8Array(await f.slice(0,512*1024).arrayBuffer()),r={};try{
+if(a.length>10&&text(a.slice(0,3))==='ID3'&&[3,4].includes(a[3])&&!(a[5]&0xc0)){let end=Math.min(a.length,10+bits(a,6));for(let i=10;i+10<=end;){let key=text(a.slice(i,i+4)),len=a[3]===4?bits(a,i+4):u32(a,i+4);if(!len||i+10+len>end)break;const dest={TIT2:'title',TPE1:'artist',TALB:'album'}[key];if(dest&&a[i+9]===0){let s=a.slice(i+11,i+10+len),e=a[i+10];let enc=['windows-1252','utf-16le','utf-16be','utf-8'][e];if(e===1&&s[0]===254&&s[1]===255)enc='utf-16be';if(enc)r[dest]=text(s,enc)}i+=10+len;}}
+if(a.length>8&&text(a.slice(0,4))==='fLaC'){for(let i=4;i+4<=a.length;){const last=a[i]&128,kind=a[i]&127,n=a[i+1]*65536+a[i+2]*256+a[i+3],end=i+4+n;if(end>a.length)break;if(kind===4&&n>=8){let j=i+4;j+=4+le(a,j);if(j+4>end)break;let c=Math.min(le(a,j),1024);j+=4;while(c-->0&&j+4<=end){const len=le(a,j);j+=4;if(j+len>end)break;const raw=text(a.subarray(j,j+len)),split=raw.indexOf('='),key=raw.slice(0,split).toUpperCase(),dest={TITLE:'title',ARTIST:'artist',ALBUM:'album'}[key];if(dest&&split>=0&&!r[dest])r[dest]=raw.slice(split+1);j+=len;}break}if(last)break;i=end;}}
+}catch{}return Object.fromEntries(Object.entries(r).filter(([,v])=>!!v))}

@@ -1,0 +1,36 @@
+{
+  "productName": "Ellify",
+  "version": "0.1.0",
+  "identifier": "io.github.ahmadalisaim.ellify",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Ellify",
+        "width": 1150,
+        "height": 760,
+        "minWidth": 440,
+        "minHeight": 520
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self'; script-src 'self'; connect-src ipc: http://ipc.localhost 'self'; img-src 'self' blob: data:; media-src 'self' blob:"
+    },
+    "withGlobalTauri": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../LICENSE": "LICENSE.txt",
+      "../notices/WINDOWS.md": "THIRD-PARTY-NOTICES.md"
+    }
+  }
+}

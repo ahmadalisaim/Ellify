@@ -1,0 +1,9 @@
+let dbPromise;
+function db(){if(!dbPromise){dbPromise=new Promise((res,rej)=>{const r=indexedDB.open('ellify-library',1);r.onupgradeneeded=()=>{r.result.createObjectStore('tracks',{keyPath:'id'});r.result.createObjectStore('audio')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}return dbPromise}
+async function request(store,method,...args){const d=await db();return new Promise((res,rej)=>{const r=d.transaction(store).objectStore(store)[method](...args);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+export const tracks=()=>request('tracks','getAll');
+export async function blob(id){const v=await request('audio','get',id);return v instanceof Blob?v:v?.data?new Blob([v.data],{type:v.type}):null}
+export async function save(t,b){if(b.size>256*1024*1024)throw Error('Use a smaller file or the desktop player.');const data=await b.arrayBuffer();const d=await db();await new Promise((res,rej)=>{const txn=d.transaction(['tracks','audio'],'readwrite');txn.objectStore('tracks').put(t);txn.objectStore('audio').put({data,type:b.type},t.id);txn.oncomplete=res;txn.onabort=()=>rej(txn.error||Error('Cannot store audio.'))})}
+export async function remove(id){const d=await db();await new Promise((res,rej)=>{const txn=d.transaction(['tracks','audio'],'readwrite');txn.objectStore('tracks').delete(id);txn.objectStore('audio').delete(id);txn.oncomplete=res;txn.onabort=()=>rej(txn.error)})}
+export function time(n){if(!Number.isFinite(n)||n<0)return '0:00';return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
+export function nextIndex(ids,id,back,shuffle,repeat,auto=false){if(!ids.length)return -1;let i=ids.indexOf(id);if(i<0)return back?ids.length-1:0;if(auto&&repeat===2)return i;if(shuffle&&ids.length>1)return(i+1+Math.floor(Math.random()*(ids.length-1)))%ids.length;let n=i+(back?-1:1);if(n>=0&&n<ids.length)return n;if(auto&&!repeat)return -1;return(n+ids.length)%ids.length}

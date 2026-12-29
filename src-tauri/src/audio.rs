@@ -1,6 +1,4 @@
-use super::{
-    dsp, mpsc, Decoder, Duration, File, OutputStreamBuilder, PathBuf, Sink, Source, Status,
-};
+use super::{dsp, mpsc, Decoder, Duration, File, PathBuf, Sink, Source, Status};
 use std::time::Instant;
 pub enum Job {
     Start(String, PathBuf, Option<f64>),
@@ -9,6 +7,7 @@ pub enum Job {
     Seek(f64),
     Volume(f32),
     Studio(dsp::Settings),
+    Device(String),
     Stop,
     Status,
 }
@@ -38,6 +37,8 @@ impl Audio {
         let (tx, rx) = mpsc::channel::<(Job, mpsc::Sender<Result<Status, String>>)>();
         std::thread::spawn(move || {
             let mut output = None;
+            let mut output_name = String::new();
+            let mut selected = String::new();
             let mut sink: Option<Sink> = None;
             let mut fade: Option<Fade> = None;
             let mut state = Status::default();
@@ -72,8 +73,16 @@ impl Audio {
                             let decoder = Decoder::try_from(file)
                                 .map_err(|_| "This recording could not be decoded.")?;
                             let dur = decoder.total_duration().unwrap_or_default().as_secs_f64();
-                            if output.is_none() {
-                                output=Some(OutputStreamBuilder::open_default_stream().map_err(|_|"No audio output is available. Connect a playback device and try again.")?)
+                            if output.is_none() || selected != output_name {
+                                let replacement = super::device::stream(&selected)?;
+                                if let Some(old) = fade.take() {
+                                    old.out.stop()
+                                }
+                                if let Some(old) = sink.take() {
+                                    old.stop()
+                                }
+                                output = Some(replacement);
+                                output_name = selected.clone();
                             }
                             let next = Sink::connect_new(output.as_ref().unwrap().mixer());
                             next.pause();
@@ -168,6 +177,12 @@ impl Audio {
                             }
                             *ctrl.write().map_err(|_| "Studio settings unavailable.")? = s.clone();
                             settings = s;
+                        }
+                        Job::Device(name) => {
+                            if !name.is_empty() && !super::device::names()?.contains(&name) {
+                                return Err("Output device is unavailable or ambiguous.".into());
+                            }
+                            selected = name;
                         }
                         Job::Stop => {
                             if let Some(f) = fade.take() {

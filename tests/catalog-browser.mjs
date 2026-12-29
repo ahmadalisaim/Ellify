@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';import {chromium} from 'playwright';import {readFile} from 'node:fs/promises';
+const js=await readFile(new URL('../web/catalog.js',import.meta.url)),css=await readFile(new URL('../web/catalog.css',import.meta.url));
+const browser=await chromium.launch();
+try{for(const [width,platform] of [[390,'web'],[1280,'windows'],[320,'android']]){
+ const page=await browser.newPage({viewport:{width,height:800}}),calls=[];
+ await page.route('**/*',async r=>{const u=new URL(r.request().url());if(u.origin==='https://ellify.test'){if(u.pathname.endsWith('.js'))return r.fulfill({contentType:'text/javascript',body:js});if(u.pathname.endsWith('.css'))return r.fulfill({contentType:'text/css',body:css});return r.fulfill({contentType:'text/html',body:'<main></main><script type="module">import {renderCatalog} from "./catalog.js";renderCatalog(document.querySelector("main"),{platform:"'+platform+'",tracks:[{id:"owned",title:"Dreams",artist:"Fleetwood Mac",album:"Rumours"}],playTrack:id=>window.played=id})</script>'});}
+ assert.equal(u.origin,'https://itunes.apple.com');assert.equal(u.pathname,'/search');calls.push(u.href);return r.fulfill({headers:{'Access-Control-Allow-Origin':'*'},contentType:'application/json',body:JSON.stringify({results:[{wrapperType:'track',kind:'song',trackName:'Example Song',artistName:'Example Artist',collectionName:'Example Album',trackViewUrl:'https://music.apple.com/us/album/example/123?i=456',previewUrl:'https://must-not-fetch.test/file',artworkUrl100:'https://must-not-fetch.test/pic'}]})});
+ });
+ await page.goto('https://ellify.test');await page.getByText('Dreams',{exact:true}).waitFor();assert.equal(await page.locator('.catalog-card').count(),12);assert.equal(calls.length,0);
+ await page.getByRole('button',{name:'Play from my library'}).click();assert.equal(await page.evaluate(()=>window.played),'owned');
+ await page.getByRole('searchbox').fill('Dreams');assert.equal(await page.locator('.catalog-card').count(),1);assert.equal(calls.length,0);
+ if(platform!=='android'){await page.getByRole('button',{name:'Search online catalog'}).click();await page.getByText('Example Song',{exact:true}).waitFor();assert.equal(calls.length,1);assert.equal(await page.getByRole('button',{name:'Play from my library'}).count(),0);}else{await page.getByRole('button',{name:'Search offline titles'}).click();assert.equal(calls.length,0);}
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));console.log(width+'px '+platform+' passed starter/filter/explicit source/local matching/no audio/artwork requests');await page.close();
+}}finally{await browser.close()}

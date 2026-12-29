@@ -1,6 +1,6 @@
 {
   "productName": "Ellify",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "identifier": "io.github.ahmadalisaim.ellify",
   "build": {
     "frontendDist": "../web"
@@ -31,6 +31,18 @@
     "resources": {
       "../LICENSE": "LICENSE.txt",
       "../notices/WINDOWS.md": "THIRD-PARTY-NOTICES.md"
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDUyRTA1NTQwOUNDRTU0RkEKUldUNlZNNmNRRlhnVW90WU52WmdKSkxNZEkxV3pPczMvam1yR25qVkVCRStBYWxWMHZBTkp3WXAK",
+      "endpoints": [
+        "https://github.com/ahmadalisaim/Ellify/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
     }
   }
 }

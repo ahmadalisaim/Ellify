@@ -3,7 +3,7 @@ use lofty::{
     file::{AudioFile, TaggedFileExt},
     tag::Accessor,
 };
-use rodio::{Decoder, OutputStreamBuilder, Sink, Source};
+use rodio::{Decoder, Sink, Source};
 use serde::{Deserialize, Serialize};
 use std::{
     collections::BTreeMap,
@@ -38,8 +38,10 @@ struct Status {
     duration: f64,
 }
 mod audio;
+mod device;
 mod dsp;
 mod extras;
+mod update;
 use audio::{Audio, Job};
 #[tauri::command]
 fn studio(settings: dsp::Settings, audio: State<Audio>) -> Result<(), String> {
@@ -278,8 +280,30 @@ fn open_release() -> Result<(), String> {
         .map(|_| ())
         .map_err(|_| "Unable to open the release page.".to_string())
 }
+#[tauri::command]
+fn open_provider(url: String) -> Result<(), String> {
+    let parsed = tauri::Url::parse(&url).map_err(|_| "Invalid provider link.")?;
+    if parsed.scheme() != "https"
+        || !matches!(
+            parsed.host_str(),
+            Some("music.apple.com" | "itunes.apple.com")
+        )
+        || !parsed.username().is_empty()
+        || parsed.password().is_some()
+        || parsed.port().is_some()
+        || parsed.fragment().is_some()
+    {
+        return Err("Only official Apple Music HTTPS webpages can be opened.".into());
+    }
+    std::process::Command::new("explorer.exe")
+        .arg(parsed.as_str())
+        .spawn()
+        .map(|_| ())
+        .map_err(|_| "Unable to open the provider webpage.".to_string())
+}
 fn main() {
     tauri::Builder::default()
+        .plugin(tauri_plugin_updater::Builder::new().build())
         .setup(|app| {
             let dir = if std::env::args_os().any(|a| a == "--portable") {
                 std::env::current_exe()?
@@ -309,8 +333,13 @@ fn main() {
             forget_track,
             studio,
             extras::track_extras,
+            device::output_devices,
+            device::select_output,
+            update::check_signed_update,
+            update::install_signed_update,
             export_local,
             open_release,
+            open_provider,
             playback
         ])
         .run(tauri::generate_context!())

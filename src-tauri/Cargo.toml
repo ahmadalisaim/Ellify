@@ -1,6 +1,6 @@
 [package]
 name = "ellify"
-version = "0.2.0"
+version = "0.3.0"
 description = "Ellify local music player"
 edition = "2021"
 license = "GPL-3.0-only"
@@ -15,3 +15,4 @@ rodio = { version = "0.21", features = ["symphonia-all"] }
 rfd = "0.15"
 lofty = "0.22"
 uuid = {version = "1", features = ["v4"] }
+tauri-plugin-updater = "2.14.1"

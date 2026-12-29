@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_controls_label">Ellify controls</string>
+    <string name="widget_now_label">Ellify now playing (shows track)</string>
+    <string name="widget_controls_description">Control playback without showing track names.</string>
+    <string name="widget_now_description">Shows the current track title and artist on your home screen. Add only if you want to display this information.</string>
+    <string name="widget_default_title">Ellify</string>
+    <string name="widget_default_subtitle">Open your music library</string>
+    <string name="widget_open">Open Ellify</string>
+    <string name="widget_previous">Previous track</string>
+    <string name="widget_next">Next track</string>
+</resources>

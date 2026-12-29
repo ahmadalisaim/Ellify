@@ -17,13 +17,14 @@ final class AndroidBridge {
   if(key==null||!key.matches("[a-zA-Z0-9_-]{1,80}")||command==null||raw==null||raw.length()>1024*1024)return;
   try{JSONObject args=new JSONObject(raw);switch(command){
    case "import_music":activity.runOnUiThread(()->activity.pickNative(key));break;
-   case "playback":case "queue":case "forget_track":case "studio_status":case "studio_set":case "open_web_sources": activity.runOnUiThread(()->handleMain(key,command,args));break;
+   case "playback":case "queue":case "forget_track":case "studio_status":case "studio_set":case "open_web_sources":case "open_provider": activity.runOnUiThread(()->handleMain(key,command,args));break;
    case "library":case "legacy_begin":case "legacy_chunk":case "legacy_finish":case "legacy_cancel":worker.execute(()->handleStorage(key,command,args));break;
    default:reply(key,null,"Operation not supported");
   }}catch(Exception e){reply(key,null,"Invalid request");}
  }
  private void handleMain(String key,String c,JSONObject a){try{
-    if(c.equals("open_web_sources")){Intent browser=new Intent(Intent.ACTION_VIEW,Uri.parse("https://ahmadalisaim.github.io/Ellify/#sources"));browser.addCategory(Intent.CATEGORY_BROWSABLE);activity.startActivity(browser);reply(key,true,null);return;}
+      if(c.equals("open_provider")){String url=ProviderPolicy.allowed(a.optString("url"));if(url==null){reply(key,null,"Unsupported catalog address");return;}Intent browser=new Intent(Intent.ACTION_VIEW,Uri.parse(url));browser.addCategory(Intent.CATEGORY_BROWSABLE);activity.startActivity(browser);reply(key,true,null);return;}
+  if(c.equals("open_web_sources")){Intent browser=new Intent(Intent.ACTION_VIEW,Uri.parse("https://ahmadalisaim.github.io/Ellify/#sources"));browser.addCategory(Intent.CATEGORY_BROWSABLE);activity.startActivity(browser);reply(key,true,null);return;}
   if(c.equals("studio_status")||c.equals("studio_set")){PlaybackService s=PlaybackService.current();if(s==null){reply(key,new JSONObject().put("available",false),null);return;}if(c.equals("studio_set"))s.studioSet(a.getJSONObject("settings"));reply(key,s.studioStatus(),null);return;}
   if(c.equals("queue")){JSONArray ids=a.optJSONArray("ids");if(ids==null)throw new IllegalArgumentException();PlaybackService.sync(ids,a.optInt("repeat"),a.optBoolean("shuffle"));reply(key,true,null);return;}
   if(c.equals("forget_track")){String id=a.getString("id");PlaybackService s=PlaybackService.current();if(s!=null&&id.equals(s.status().optString("id")))s.stopPlayback();worker.execute(()->{try{library.forget(id);reply(key,true,null);}catch(Exception e){reply(key,null,"Cannot remove track");}});return;}
